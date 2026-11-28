@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-11-28T18:51:04.922843+00:00",
+  "last_update": "2026-11-28T19:01:09.695238+00:00",
   "outages": [
     {
       "type": "planned",
@@ -1850,6 +1850,16 @@
       "end_time": "2026-11-28T20:00:00",
       "original_description": "Poznań al. Aleje Karola Marcinkowskiego 32, ul. Solna 6.",
       "id": "a2ecf2ac6eae9678a8fdcf42c1c59460"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Gromadzka, Osiedle Na Murawie, Stare Winogrady, Winogrady, Poznań, województwo wielkopolskie, 60-001, Polska",
+      "lat": 52.4275421,
+      "lon": 16.9374257,
+      "start_time": "Brak danych",
+      "end_time": "2026-11-28T21:30:00",
+      "original_description": "Poznań ul. Gromadzka 14A.",
+      "id": "5a27512ac610e1c20788c0d0f4eb795c"
     }
   ]
 }
