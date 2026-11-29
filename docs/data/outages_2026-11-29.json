@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-11-29T08:56:03.517104+00:00",
+  "last_update": "2026-11-29T09:06:08.053821+00:00",
   "outages": [
     {
       "type": "planned",
@@ -1340,6 +1340,16 @@
       "end_time": "2026-11-29T10:00:00",
       "original_description": "Poznań ul. Gromadzka 14A.",
       "id": "43a003de80c6f76fbac3e9a5dd59408f"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Gromadzka, Osiedle Na Murawie, Stare Winogrady, Winogrady, Poznań, województwo wielkopolskie, 60-001, Polska",
+      "lat": 52.4275421,
+      "lon": 16.9374257,
+      "start_time": "Brak danych",
+      "end_time": "2026-11-29T11:30:00",
+      "original_description": "Poznań ul. Gromadzka 14A.",
+      "id": "3c626710ffada20aa3135ef8c0e41c15"
     }
   ]
 }
