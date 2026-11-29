@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-11-29T12:17:28.767423+00:00",
+  "last_update": "2026-11-29T15:53:11.134672+00:00",
   "outages": [
     {
       "type": "planned",
@@ -1460,6 +1460,26 @@
       "end_time": "2026-11-29T14:00:00",
       "original_description": "Poznań ul. Gromadzka 14A.",
       "id": "b4f292b83ecb87e615c0de1c8d26b882"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Osiedle Rusa, Chartowo, Poznań, województwo wielkopolskie, 61-245, Polska",
+      "lat": 52.3887164,
+      "lon": 16.9871271,
+      "start_time": "Brak danych",
+      "end_time": "2026-11-29T18:00:00",
+      "original_description": "Poznań os. Rusa 11, 11 INTRO, 11/11, 92, 93, 94, 95.",
+      "id": "74c9fe7d675e9e9250556f6c173b6e49"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Gromadzka, Osiedle Na Murawie, Stare Winogrady, Winogrady, Poznań, województwo wielkopolskie, 60-001, Polska",
+      "lat": 52.4275421,
+      "lon": 16.9374257,
+      "start_time": "Brak danych",
+      "end_time": "2026-11-29T19:00:00",
+      "original_description": "Poznań ul. Gromadzka 14A.",
+      "id": "5abc788cd74776a854bdd68e245542a0"
     }
   ]
 }
