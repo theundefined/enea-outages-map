@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-11-29T05:36:39.039696+00:00",
+  "last_update": "2026-11-29T06:45:08.420351+00:00",
   "outages": [
     {
       "type": "planned",
@@ -1293,6 +1293,16 @@
     },
     {
       "type": "unplanned",
+      "geocoded_address": "Gromadzka, Osiedle Na Murawie, Stare Winogrady, Winogrady, Poznań, województwo wielkopolskie, 60-001, Polska",
+      "lat": 52.4275421,
+      "lon": 16.9374257,
+      "start_time": "Brak danych",
+      "end_time": "2026-11-29T07:00:00",
+      "original_description": "Poznań ul. Gromadzka 14A.",
+      "id": "df699198fd6d6f4f7bc59c30c197f791"
+    },
+    {
+      "type": "unplanned",
       "geocoded_address": "Solna, Święty Marcin, Stare Miasto, Poznań, województwo wielkopolskie, 61-735, Polska",
       "lat": 52.4114704,
       "lon": 16.9306253,
@@ -1300,6 +1310,26 @@
       "end_time": "2026-11-29T07:00:00",
       "original_description": "Poznań al. Aleje Karola Marcinkowskiego 32, ul. Solna 6.",
       "id": "ffdcae43d2fcccaa81ecacc00973124d"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Aleje Karola Marcinkowskiego, Chwaliszewo, Stare Miasto, Poznań, województwo wielkopolskie, 61-735, Polska",
+      "lat": 52.4114859,
+      "lon": 16.9299489,
+      "start_time": "Brak danych",
+      "end_time": "2026-11-29T08:30:00",
+      "original_description": "Poznań al. Aleje Karola Marcinkowskiego 32, ul. Solna 6.",
+      "id": "9615ab435a8a9eedd98482b63a73aa6b"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Solna, Święty Marcin, Stare Miasto, Poznań, województwo wielkopolskie, 61-735, Polska",
+      "lat": 52.4114704,
+      "lon": 16.9306253,
+      "start_time": "Brak danych",
+      "end_time": "2026-11-29T08:30:00",
+      "original_description": "Poznań al. Aleje Karola Marcinkowskiego 32, ul. Solna 6.",
+      "id": "0a1a6aa088483557c2772bccc8d63966"
     }
   ]
 }
