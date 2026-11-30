@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-11-30T07:01:27.263942+00:00",
+  "last_update": "2026-11-30T07:11:31.720881+00:00",
   "outages": [
     {
       "type": "planned",
@@ -1173,6 +1173,26 @@
     },
     {
       "type": "planned",
+      "geocoded_address": "Pelplińska, Sytkowo, Smochowice, Krzyżowniki-Smochowice, Poznań, województwo wielkopolskie, 60-446, Polska",
+      "lat": 52.4274275,
+      "lon": 16.8225647,
+      "start_time": "2026-12-14T08:30:00",
+      "end_time": "2026-12-14T15:30:00",
+      "original_description": "Poznań: ul. Pelplińska od 13 do 35 nieparzyste, od 14 do 32 parzyste ul. Starogardzka od 2 do 62 parzyste, 53, 65, 69/71.",
+      "id": "ab2c3d08c5f9efe1e320111967785c80"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Starogardzka, Smochowice, Krzyżowniki-Smochowice, Poznań, województwo wielkopolskie, 60-446, Polska",
+      "lat": 52.4301083,
+      "lon": 16.8188474,
+      "start_time": "2026-12-14T08:30:00",
+      "end_time": "2026-12-14T15:30:00",
+      "original_description": "Poznań: ul. Pelplińska od 13 do 35 nieparzyste, od 14 do 32 parzyste ul. Starogardzka od 2 do 62 parzyste, 53, 65, 69/71.",
+      "id": "35eb23fca6edb8923f934d36da5ce1ff"
+    },
+    {
+      "type": "planned",
       "geocoded_address": "Osiedle Kosmonautów, Winogrady, Poznań, województwo wielkopolskie, 61-642, Polska",
       "lat": 52.4375448,
       "lon": 16.9436717,
@@ -1190,6 +1210,26 @@
       "end_time": "2026-12-15T16:30:00",
       "original_description": "Poznań: ul. Ratajczaka 18E, 20, 22, 24, 26/5, 26/6, 26/7, 26/8.",
       "id": "598925d0b5d30f27fbea3f1e93b78c6c"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Pelplińska, Sytkowo, Smochowice, Krzyżowniki-Smochowice, Poznań, województwo wielkopolskie, 60-446, Polska",
+      "lat": 52.4274275,
+      "lon": 16.8225647,
+      "start_time": "2026-12-16T08:30:00",
+      "end_time": "2026-12-16T15:30:00",
+      "original_description": "Poznań: ul. Pelplińska od 13 do 35 nieparzyste, od 14 do 32 parzyste ul. Starogardzka od 2 do 62 parzyste, 53, 65, 69/71.",
+      "id": "d7a744c389d5415b73dd9ccd701db8d3"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Starogardzka, Smochowice, Krzyżowniki-Smochowice, Poznań, województwo wielkopolskie, 60-446, Polska",
+      "lat": 52.4301083,
+      "lon": 16.8188474,
+      "start_time": "2026-12-16T08:30:00",
+      "end_time": "2026-12-16T15:30:00",
+      "original_description": "Poznań: ul. Pelplińska od 13 do 35 nieparzyste, od 14 do 32 parzyste ul. Starogardzka od 2 do 62 parzyste, 53, 65, 69/71.",
+      "id": "6b772d32852a3d18859c53ff2613d26d"
     },
     {
       "type": "unplanned",
