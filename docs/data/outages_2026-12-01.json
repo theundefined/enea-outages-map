@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-01T08:12:24.393239+00:00",
+  "last_update": "2026-12-01T08:22:28.593815+00:00",
   "outages": [
     {
       "type": "planned",
@@ -1160,6 +1160,46 @@
       "end_time": "2026-12-10T11:30:00",
       "original_description": "Poznań: ul. Rymanowska, ul. Rudzka 4D-P, od 6 do 20 parzyste, od 5 do 19 nieparzyste, ul. Krzesiny od 1 do 11 nieparzyste, od 2 do 10 parzyste, ul. Tarnowska 9, 11.",
       "id": "13377fd8e3b25aac5a9fcff7d460a687"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Baltazara Lewandowskiego, Morasko, Morasko-Radojewo, Poznań, województwo wielkopolskie, 61-680, Polska",
+      "lat": 52.4795048,
+      "lon": 16.9326226,
+      "start_time": "2026-12-11T08:30:00",
+      "end_time": "2026-12-11T11:30:00",
+      "original_description": "Poznań: ul. Jaśkowiaka od 1 do 13 nieparzyste, od 2 do 6 parzyste, ul. Lewandowskiego, ul. Morasko 55, 57, 90, 92, 94, 96, 96A, ul. Sióstr Misjonarek 5, 8.",
+      "id": "e9dd46f18ca7388a0a6867476092cd0e"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Jaśkowiaka, Franciszka Jaśkowiaka, Morasko, Morasko-Radojewo, Poznań, województwo wielkopolskie, 61-680, Polska",
+      "lat": 52.4886131,
+      "lon": 16.9147236,
+      "start_time": "2026-12-11T08:30:00",
+      "end_time": "2026-12-11T11:30:00",
+      "original_description": "Poznań: ul. Jaśkowiaka od 1 do 13 nieparzyste, od 2 do 6 parzyste, ul. Lewandowskiego, ul. Morasko 55, 57, 90, 92, 94, 96, 96A, ul. Sióstr Misjonarek 5, 8.",
+      "id": "95f5770f1dab0f5b695494bc2659f19e"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Morasko, Morasko-Radojewo, Poznań, województwo wielkopolskie, Polska",
+      "lat": 52.4892306,
+      "lon": 16.9095915,
+      "start_time": "2026-12-11T08:30:00",
+      "end_time": "2026-12-11T11:30:00",
+      "original_description": "Poznań: ul. Jaśkowiaka od 1 do 13 nieparzyste, od 2 do 6 parzyste, ul. Lewandowskiego, ul. Morasko 55, 57, 90, 92, 94, 96, 96A, ul. Sióstr Misjonarek 5, 8.",
+      "id": "f4d433fc1e465ee26d159fa0294a83fd"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Sióstr Misjonarek, Morasko, Morasko-Radojewo, Poznań, województwo wielkopolskie, 60-683, Polska",
+      "lat": 52.4896748,
+      "lon": 16.9078657,
+      "start_time": "2026-12-11T08:30:00",
+      "end_time": "2026-12-11T11:30:00",
+      "original_description": "Poznań: ul. Jaśkowiaka od 1 do 13 nieparzyste, od 2 do 6 parzyste, ul. Lewandowskiego, ul. Morasko 55, 57, 90, 92, 94, 96, 96A, ul. Sióstr Misjonarek 5, 8.",
+      "id": "b785c33dd21dad81e15c8f4038f28b18"
     },
     {
       "type": "planned",
