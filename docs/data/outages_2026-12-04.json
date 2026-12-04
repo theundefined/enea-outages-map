@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-04T11:00:38.679707+00:00",
+  "last_update": "2026-12-04T11:10:43.093331+00:00",
   "outages": [
     {
       "type": "planned",
@@ -750,6 +750,46 @@
       "end_time": "2026-12-17T15:00:00",
       "original_description": "Poznań: os. Pod Lipami 15.",
       "id": "bd3e561fd574508ecfee4fbc8633ad44"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Boranta, Naramowice, Poznań, województwo wielkopolskie, 61-607, Polska",
+      "lat": 52.4565662,
+      "lon": 16.9494982,
+      "start_time": "2026-12-17T08:30:00",
+      "end_time": "2026-12-17T12:00:00",
+      "original_description": "Poznań: ul. Rubież 35, 37, 40, 43, 45, 47, od 51 do 57 nieparzyste, 69, ul. Boranta 24, ul. Juranda 13, ul. Naramowicka od 249 do 255 nieparzyste, 222, 222A, 224, 224A.",
+      "id": "aa60f10efe362ecf175b8740bfd1be48"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Juranda, Naramowice, Poznań, województwo wielkopolskie, 61-612, Polska",
+      "lat": 52.4540119,
+      "lon": 16.9556167,
+      "start_time": "2026-12-17T08:30:00",
+      "end_time": "2026-12-17T12:00:00",
+      "original_description": "Poznań: ul. Rubież 35, 37, 40, 43, 45, 47, od 51 do 57 nieparzyste, 69, ul. Boranta 24, ul. Juranda 13, ul. Naramowicka od 249 do 255 nieparzyste, 222, 222A, 224, 224A.",
+      "id": "7856edeb812f2461c67411551d449cdf"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Naramowicka, Szeląg, Nowe Winogrady Południe, Winogrady, Poznań, województwo wielkopolskie, 60-001, Polska",
+      "lat": 52.4294534,
+      "lon": 16.9466555,
+      "start_time": "2026-12-17T08:30:00",
+      "end_time": "2026-12-17T12:00:00",
+      "original_description": "Poznań: ul. Rubież 35, 37, 40, 43, 45, 47, od 51 do 57 nieparzyste, 69, ul. Boranta 24, ul. Juranda 13, ul. Naramowicka od 249 do 255 nieparzyste, 222, 222A, 224, 224A.",
+      "id": "f6f5b435200544796ee44363e9b9bf43"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Rubież, Osiedle Za Fortem, Naramowice, Poznań, województwo wielkopolskie, 61-619, Polska",
+      "lat": 52.4492865,
+      "lon": 16.9505211,
+      "start_time": "2026-12-17T08:30:00",
+      "end_time": "2026-12-17T12:00:00",
+      "original_description": "Poznań: ul. Rubież 35, 37, 40, 43, 45, 47, od 51 do 57 nieparzyste, 69, ul. Boranta 24, ul. Juranda 13, ul. Naramowicka od 249 do 255 nieparzyste, 222, 222A, 224, 224A.",
+      "id": "78546fc00a9c9c1031b085cbc3d89ca7"
     },
     {
       "type": "planned",
