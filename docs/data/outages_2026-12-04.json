@@ -1,0 +1,855 @@
+{
+  "last_update": "2026-12-04T00:09:11.909295+00:00",
+  "outages": [
+    {
+      "type": "planned",
+      "geocoded_address": "Olszynka, Grunwald Południe, Grunwald, Poznań, województwo wielkopolskie, 60-308, Polska",
+      "lat": 52.3949944,
+      "lon": 16.8685667,
+      "start_time": "2026-12-04T08:30:00",
+      "end_time": "2026-12-04T11:30:00",
+      "original_description": "Poznań: ul. Olszynka od 3 do 11 nieparzyste, 4, 12A, ul. Palacza 145.",
+      "id": "02d5eb24d2b76997cac27a70b2e991ec"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Palacza, Krzysztofa Arciszewskiego, Grunwald, Łazarz, Poznań, województwo wielkopolskie, 60-271, Polska",
+      "lat": 52.3897825,
+      "lon": 16.8834981,
+      "start_time": "2026-12-04T08:30:00",
+      "end_time": "2026-12-04T11:30:00",
+      "original_description": "Poznań: ul. Olszynka od 3 do 11 nieparzyste, 4, 12A, ul. Palacza 145.",
+      "id": "339a3e011ee15e0098375c1a461310bb"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Głogowska, Osiedle Hetmańskie HCP, Łazarz, Poznań, województwo wielkopolskie, 60-244, Polska",
+      "lat": 52.3883109,
+      "lon": 16.8923596,
+      "start_time": "2026-12-04T08:30:00",
+      "end_time": "2026-12-04T14:30:00",
+      "original_description": "Poznań: ul. Głogowska 55/57, ul. Strusia 1, 2, 2A, 3, 3A.",
+      "id": "6ed202455f4b34c484df1dfd0725501d"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Wielospecjalistyczny Szpital Miejski im. Józefa Strusia, Arcybiskupa Walentego Dymka, Osiedle Przemysława, Antoninek-Zieliniec-Kobylepole, Poznań, województwo wielkopolskie, 61-064, Polska",
+      "lat": 52.3899475,
+      "lon": 16.9970486,
+      "start_time": "2026-12-04T08:30:00",
+      "end_time": "2026-12-04T14:30:00",
+      "original_description": "Poznań: ul. Głogowska 55/57, ul. Strusia 1, 2, 2A, 3, 3A.",
+      "id": "aaa61c70f0e53c4aa93400f98d3e2ee8"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Deszczowa, Morasko, Morasko-Radojewo, Poznań, województwo wielkopolskie, 60-683, Polska",
+      "lat": 52.4688535,
+      "lon": 16.906224,
+      "start_time": "2026-12-07T08:00:00",
+      "end_time": "2026-12-07T15:00:00",
+      "original_description": "Poznań: ul. Nad Różanym Potokiem od 2 do 17, ul. Deszczowa dz. 347/1, dz. 351/1.",
+      "id": "8a3fa757be8edd3075744845825770ea"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Nad Różanym Potokiem, Morasko, Morasko-Radojewo, Poznań, województwo wielkopolskie, 60-683, Polska",
+      "lat": 52.4723652,
+      "lon": 16.9060891,
+      "start_time": "2026-12-07T08:00:00",
+      "end_time": "2026-12-07T15:00:00",
+      "original_description": "Poznań: ul. Nad Różanym Potokiem od 2 do 17, ul. Deszczowa dz. 347/1, dz. 351/1.",
+      "id": "bea8fa8e135ab87c9d519b33b57d3fe0"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Gubińska, Junikowo, Poznań, województwo wielkopolskie, 60-163, Polska",
+      "lat": 52.38372,
+      "lon": 16.851838,
+      "start_time": "2026-12-07T08:30:00",
+      "end_time": "2026-12-07T11:30:00",
+      "original_description": "Poznań: ul. Odległa od 2 do 12 parzyste, od 3 do 19 nieparzyste, ul. Kopanina 103, ul. Gubińska 10, ul. Wągrowiecka 14, dz. 40/2.",
+      "id": "9e54903d751ad5528a4211678d0c8faf"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Kopanina, Górczyn, Poznań, województwo wielkopolskie, Polska",
+      "lat": 52.3751848,
+      "lon": 16.8622863,
+      "start_time": "2026-12-07T08:30:00",
+      "end_time": "2026-12-07T11:30:00",
+      "original_description": "Poznań: ul. Odległa od 2 do 12 parzyste, od 3 do 19 nieparzyste, ul. Kopanina 103, ul. Gubińska 10, ul. Wągrowiecka 14, dz. 40/2.",
+      "id": "51eadc05d91d6561dda0b315656e4b3f"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Odległa, Junikowo, Poznań, województwo wielkopolskie, 60-161, Polska",
+      "lat": 52.3815734,
+      "lon": 16.8564613,
+      "start_time": "2026-12-07T08:30:00",
+      "end_time": "2026-12-07T11:30:00",
+      "original_description": "Poznań: ul. Odległa od 2 do 12 parzyste, od 3 do 19 nieparzyste, ul. Kopanina 103, ul. Gubińska 10, ul. Wągrowiecka 14, dz. 40/2.",
+      "id": "cf2c2deae08b1c3f45cf4f78ca854dfa"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Wągrowiecka, Junikowo, Poznań, województwo wielkopolskie, 60-162, Polska",
+      "lat": 52.380693,
+      "lon": 16.854962,
+      "start_time": "2026-12-07T08:30:00",
+      "end_time": "2026-12-07T11:30:00",
+      "original_description": "Poznań: ul. Odległa od 2 do 12 parzyste, od 3 do 19 nieparzyste, ul. Kopanina 103, ul. Gubińska 10, ul. Wągrowiecka 14, dz. 40/2.",
+      "id": "a971dafe257c2a5e65ce8884bae6b626"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Jaśkowiaka, Franciszka Jaśkowiaka, Morasko, Morasko-Radojewo, Poznań, województwo wielkopolskie, 61-680, Polska",
+      "lat": 52.4886131,
+      "lon": 16.9147236,
+      "start_time": "2026-12-07T08:30:00",
+      "end_time": "2026-12-07T14:00:00",
+      "original_description": "Poznań: ul. Jaśkowiaka  96, 100, 102.",
+      "id": "02e28244e66443219c9805a50f70b112"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Augustyna Szamarzewskiego, Jeżyckie Osiedle, Rynek Jeżycki, Jeżyce, Poznań, województwo wielkopolskie, 60-514, Polska",
+      "lat": 52.4106938,
+      "lon": 16.9002301,
+      "start_time": "2026-12-07T08:30:00",
+      "end_time": "2026-12-07T14:30:00",
+      "original_description": "Poznań: ul. Szamarzewskiego 61, 63, 65.",
+      "id": "b8042c02926e1505ef1d91a60187b12e"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Krotoszyńska, Garaszewo, Krzesiny-Pokrzywno-Garaszewo, Poznań, województwo wielkopolskie, 61-316, Polska",
+      "lat": 52.3615136,
+      "lon": 16.9724205,
+      "start_time": "2026-12-07T08:30:00",
+      "end_time": "2026-12-07T14:30:00",
+      "original_description": "Poznań: ul. Krotoszyńska od 5 do 17.",
+      "id": "c99581b2ccf1758b903d101423d5b455"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "ENEA Stadion, Rumuńska, Kasztelanów, Grunwald Południe, Poznań, województwo wielkopolskie, 60-322, Polska",
+      "lat": 52.3976795,
+      "lon": 16.8581003,
+      "start_time": "2026-12-07T08:30:00",
+      "end_time": "2026-12-07T15:30:00",
+      "original_description": "Poznań: os. Lecha od 4 do 7.",
+      "id": "c82e32da9679c1afb62887c37f6b403e"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "ENEA Stadion, Rumuńska, Kasztelanów, Grunwald Południe, Poznań, województwo wielkopolskie, 60-322, Polska",
+      "lat": 52.3976795,
+      "lon": 16.8581003,
+      "start_time": "2026-12-07T08:30:00",
+      "end_time": "2026-12-07T15:30:00",
+      "original_description": "Poznań: os. Lecha od 25 do 28.",
+      "id": "d03a99ef330bf2b9c3837effe1a7e740"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "ENEA Stadion, Rumuńska, Kasztelanów, Grunwald Południe, Poznań, województwo wielkopolskie, 60-322, Polska",
+      "lat": 52.3976795,
+      "lon": 16.8581003,
+      "start_time": "2026-12-07T08:30:00",
+      "end_time": "2026-12-07T15:30:00",
+      "original_description": "Poznań: os. Lecha od 98 do 101.",
+      "id": "fa6ce1cba423046a16f908d703bbc76b"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Jarzębowa, Dębiec, Świerczewo, Poznań, województwo wielkopolskie, 61-432, Polska",
+      "lat": 52.3668001,
+      "lon": 16.8933102,
+      "start_time": "2026-12-08T08:00:00",
+      "end_time": "2026-12-08T14:30:00",
+      "original_description": "Poznań: ul. Opolska 58, 70, od 49 do 59 nieparzyste, ul. Jesionowa 16 Biedronka, stacja ładowania, 18,  ul. Jarzębowa.",
+      "id": "33e00e1c8fd805b6f1a3d7195b3081cf"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Jesionowa, Dębiec, Świerczewo, Poznań, województwo wielkopolskie, 61-429, Polska",
+      "lat": 52.3696271,
+      "lon": 16.8931065,
+      "start_time": "2026-12-08T08:00:00",
+      "end_time": "2026-12-08T14:30:00",
+      "original_description": "Poznań: ul. Opolska 58, 70, od 49 do 59 nieparzyste, ul. Jesionowa 16 Biedronka, stacja ładowania, 18,  ul. Jarzębowa.",
+      "id": "1da1a9db680011ff6e434fde126ffe44"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Opolska, Świerczewo, Poznań, województwo wielkopolskie, 61-404, Polska",
+      "lat": 52.3625639,
+      "lon": 16.8910512,
+      "start_time": "2026-12-08T08:00:00",
+      "end_time": "2026-12-08T14:30:00",
+      "original_description": "Poznań: ul. Opolska 58, 70, od 49 do 59 nieparzyste, ul. Jesionowa 16 Biedronka, stacja ładowania, 18,  ul. Jarzębowa.",
+      "id": "7fcf6c1b9837dd6fe8f72b2c440d5488"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Bogumiła Krygowskiego, Umultowo, Poznań, województwo wielkopolskie, 61-606, Polska",
+      "lat": 52.4625191,
+      "lon": 16.9367791,
+      "start_time": "2026-12-08T08:00:00",
+      "end_time": "2026-12-08T15:00:00",
+      "original_description": "Poznań: ul. Jasna Rola od 43 do 61 nieparzyste, 61A, od 50 do 68 parzyste, ul. Bronisława, ul. Krygowskiego 7, dz. 5/15.",
+      "id": "b947fa527b47e51ba3d39d2e46af220a"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Bronisława, Umultowo, Poznań, województwo wielkopolskie, 61-606, Polska",
+      "lat": 52.4624668,
+      "lon": 16.9323522,
+      "start_time": "2026-12-08T08:00:00",
+      "end_time": "2026-12-08T15:00:00",
+      "original_description": "Poznań: ul. Jasna Rola od 43 do 61 nieparzyste, 61A, od 50 do 68 parzyste, ul. Bronisława, ul. Krygowskiego 7, dz. 5/15.",
+      "id": "9d301f7978a6dc97b916fb91a40fed83"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Jasna Rola, Naramowice, Poznań, województwo wielkopolskie, 61-609, Polska",
+      "lat": 52.4542749,
+      "lon": 16.941773,
+      "start_time": "2026-12-08T08:00:00",
+      "end_time": "2026-12-08T15:00:00",
+      "original_description": "Poznań: ul. Jasna Rola od 43 do 61 nieparzyste, 61A, od 50 do 68 parzyste, ul. Bronisława, ul. Krygowskiego 7, dz. 5/15.",
+      "id": "178eba85eaaecd2c3346be698b303529"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Nowowiejskiego, Feliksa Nowowiejskiego, Przepadek, Stare Miasto, Poznań, województwo wielkopolskie, 61-734, Polska",
+      "lat": 52.4148292,
+      "lon": 16.9197079,
+      "start_time": "2026-12-08T08:30:00",
+      "end_time": "2026-12-08T12:30:00",
+      "original_description": "Poznań: ul. Noskowskiego 11, 13.",
+      "id": "c5baf82b5369e9a1995faaacd0ab7046"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Galla Anonima, Jeżyce, Poznań, województwo wielkopolskie, 60-548, Polska",
+      "lat": 52.413631,
+      "lon": 16.8937291,
+      "start_time": "2026-12-08T08:30:00",
+      "end_time": "2026-12-08T14:30:00",
+      "original_description": "Poznań: ul. Galla Anonima od 1 do 11 nieparzyste, 11A-C, dz. 8/13.",
+      "id": "9699b563bd20b5e62630584a6778ad4c"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "ENEA Stadion, Rumuńska, Kasztelanów, Grunwald Południe, Poznań, województwo wielkopolskie, 60-322, Polska",
+      "lat": 52.3976795,
+      "lon": 16.8581003,
+      "start_time": "2026-12-08T08:30:00",
+      "end_time": "2026-12-08T15:30:00",
+      "original_description": "Poznań: os. Lecha 45, 46, 47, 48, 49, 50.",
+      "id": "d1e85d0d2d2bd8a139e18f6b317f46b2"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Górecka, Dębiec, Świerczewo, Poznań, województwo wielkopolskie, 61-424, Polska",
+      "lat": 52.3718577,
+      "lon": 16.8928666,
+      "start_time": "2026-12-08T10:30:00",
+      "end_time": "2026-12-08T11:30:00",
+      "original_description": "Poznań: ul. Krauthofera 55, 55A-U, od 40 do 56A parzyste , ul. Wrońskiego 9/2, ul. Górecka 26, 26A-B, 28.",
+      "id": "3115c89f57c5648d57e29dc6a8fa9339"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Józefa Wrońskiego, Górczyn, Poznań, województwo wielkopolskie, 60-203, Polska",
+      "lat": 52.3852404,
+      "lon": 16.8961853,
+      "start_time": "2026-12-08T10:30:00",
+      "end_time": "2026-12-08T11:30:00",
+      "original_description": "Poznań: ul. Krauthofera 55, 55A-U, od 40 do 56A parzyste , ul. Wrońskiego 9/2, ul. Górecka 26, 26A-B, 28.",
+      "id": "92c9e65b4b25e57c1735b5d1aebc7a53"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Krauthofera, Romana Dmowskiego, Górczyn, Poznań, województwo wielkopolskie, 60-204, Polska",
+      "lat": 52.3850484,
+      "lon": 16.8944095,
+      "start_time": "2026-12-08T10:30:00",
+      "end_time": "2026-12-08T11:30:00",
+      "original_description": "Poznań: ul. Krauthofera 55, 55A-U, od 40 do 56A parzyste , ul. Wrońskiego 9/2, ul. Górecka 26, 26A-B, 28.",
+      "id": "806dba41215443f8b385bbdcfd196ce6"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Plac Wiktora Degi, Różany Potok, Umultowo, Poznań, województwo wielkopolskie, 61-606, Polska",
+      "lat": 52.4658291,
+      "lon": 16.9386686,
+      "start_time": "2026-12-09T08:00:00",
+      "end_time": "2026-12-09T11:00:00",
+      "original_description": "Poznań: pl. Wiktora Degi 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.",
+      "id": "91116be0e57f1135fae6ed8340fdd2ab"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Podbiałowa, Radojewo, Morasko-Radojewo, Poznań, województwo wielkopolskie, 61-680, Polska",
+      "lat": 52.4983301,
+      "lon": 16.9477619,
+      "start_time": "2026-12-09T08:00:00",
+      "end_time": "2026-12-09T12:00:00",
+      "original_description": "Poznań: ul. Podbiałowa od 13 do 17 nieparzyste, 17A, 22, 22A, 24, dz. 104/3.",
+      "id": "7c5b541ebbc80845c78ab78c297f4576"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "28 Czerwca 1956 roku, Dębina, Zielony Dębiec, Poznań, województwo wielkopolskie, 61-441, Polska",
+      "lat": 52.3532487,
+      "lon": 16.9017169,
+      "start_time": "2026-12-09T08:30:00",
+      "end_time": "2026-12-09T12:30:00",
+      "original_description": "Poznań: ul. św. Trójcy, ul. Fiołkowa, ul. 28 Czerwca 1956r. 279, 281, 283, ul. Wiśniowa 14, 15, 17, 19, ul. Wrzosowa 10, 12, dz. 2/6, ul. Modrakowa.",
+      "id": "eeaf4d076a9ee3d06273379cd7bcfb2c"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Fiołkowa, Wilda, Poznań, województwo wielkopolskie, 61-478, Polska",
+      "lat": 52.3747467,
+      "lon": 16.9076006,
+      "start_time": "2026-12-09T08:30:00",
+      "end_time": "2026-12-09T12:30:00",
+      "original_description": "Poznań: ul. św. Trójcy, ul. Fiołkowa, ul. 28 Czerwca 1956r. 279, 281, 283, ul. Wiśniowa 14, 15, 17, 19, ul. Wrzosowa 10, 12, dz. 2/6, ul. Modrakowa.",
+      "id": "3e29f72158c49b9679b42f79bd030c1b"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Modrakowa, Dębiec, Zielony Dębiec, Poznań, województwo wielkopolskie, 61-464, Polska",
+      "lat": 52.3720027,
+      "lon": 16.9102027,
+      "start_time": "2026-12-09T08:30:00",
+      "end_time": "2026-12-09T12:30:00",
+      "original_description": "Poznań: ul. św. Trójcy, ul. Fiołkowa, ul. 28 Czerwca 1956r. 279, 281, 283, ul. Wiśniowa 14, 15, 17, 19, ul. Wrzosowa 10, 12, dz. 2/6, ul. Modrakowa.",
+      "id": "a6101123e3474601b4f64941b13b4e79"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Wiśniowa, Wilda, Poznań, województwo wielkopolskie, 61-478, Polska",
+      "lat": 52.3752583,
+      "lon": 16.909929,
+      "start_time": "2026-12-09T08:30:00",
+      "end_time": "2026-12-09T12:30:00",
+      "original_description": "Poznań: ul. św. Trójcy, ul. Fiołkowa, ul. 28 Czerwca 1956r. 279, 281, 283, ul. Wiśniowa 14, 15, 17, 19, ul. Wrzosowa 10, 12, dz. 2/6, ul. Modrakowa.",
+      "id": "3fcf34d30e0f36873a076b42e53c8541"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Wrzosowa, Wilda, Poznań, województwo wielkopolskie, 61-477, Polska",
+      "lat": 52.3733013,
+      "lon": 16.9105834,
+      "start_time": "2026-12-09T08:30:00",
+      "end_time": "2026-12-09T12:30:00",
+      "original_description": "Poznań: ul. św. Trójcy, ul. Fiołkowa, ul. 28 Czerwca 1956r. 279, 281, 283, ul. Wiśniowa 14, 15, 17, 19, ul. Wrzosowa 10, 12, dz. 2/6, ul. Modrakowa.",
+      "id": "35272ce1b1fc452b9d7eda283497650f"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Świętej Trójcy, Wilda, Poznań, województwo wielkopolskie, 61-440, Polska",
+      "lat": 52.3740654,
+      "lon": 16.9071534,
+      "start_time": "2026-12-09T08:30:00",
+      "end_time": "2026-12-09T12:30:00",
+      "original_description": "Poznań: ul. św. Trójcy, ul. Fiołkowa, ul. 28 Czerwca 1956r. 279, 281, 283, ul. Wiśniowa 14, 15, 17, 19, ul. Wrzosowa 10, 12, dz. 2/6, ul. Modrakowa.",
+      "id": "912eb404b52f2e9fd0c4bd6cffdd942a"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Franciszka Firlika, Piątkowo, Poznań, województwo wielkopolskie, 60-691, Polska",
+      "lat": 52.4527842,
+      "lon": 16.9006157,
+      "start_time": "2026-12-09T08:30:00",
+      "end_time": "2026-12-09T13:00:00",
+      "original_description": "Poznań: ul. Firlika 11A-I.",
+      "id": "bf9b8c3a58fbd27a39ccfce22a529de5"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Biblioteka Uniwersytecka, Franciszka Ratajczaka, Święty Marcin, Stare Miasto, Poznań, województwo wielkopolskie, 61-816, Polska",
+      "lat": 52.4068379,
+      "lon": 16.9252304,
+      "start_time": "2026-12-09T08:30:00",
+      "end_time": "2026-12-09T16:30:00",
+      "original_description": "Poznań: ul. Taczaka od 18, 19, 20, 21, 22, 23, 24, ul. Ratajczaka 23, 25.",
+      "id": "4817d530dae79714857b1905d698fdd6"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Biblioteka Uniwersytecka, Franciszka Ratajczaka, Święty Marcin, Stare Miasto, Poznań, województwo wielkopolskie, 61-816, Polska",
+      "lat": 52.4068379,
+      "lon": 16.9252304,
+      "start_time": "2026-12-09T08:30:00",
+      "end_time": "2026-12-09T16:30:00",
+      "original_description": "Poznań: ul. Ratajczaka 19, 23, 25, 27,",
+      "id": "aa2846b7517a56ed2b04dbbcff3d744e"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Hop & go, Stanisława Taczaka, Święty Marcin, Stare Miasto, Poznań, województwo wielkopolskie, 61-819, Polska",
+      "lat": 52.4057448,
+      "lon": 16.920986,
+      "start_time": "2026-12-09T08:30:00",
+      "end_time": "2026-12-09T16:30:00",
+      "original_description": "Poznań: ul. Taczaka od 18, 19, 20, 21, 22, 23, 24, ul. Ratajczaka 23, 25.",
+      "id": "eecd4ef3d04d4ed80d2ff6bd0815c13a"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Poznań Krzesiny, Skrzydlata, Baraki, Krzesiny, Krzesiny-Pokrzywno-Garaszewo, Poznań, województwo wielkopolskie, 61-317, Polska",
+      "lat": 52.3416969,
+      "lon": 16.9755354,
+      "start_time": "2026-12-10T08:30:00",
+      "end_time": "2026-12-10T11:30:00",
+      "original_description": "Poznań: ul. Rymanowska, ul. Rudzka 4D-P, od 6 do 20 parzyste, od 5 do 19 nieparzyste, ul. Krzesiny od 1 do 11 nieparzyste, od 2 do 10 parzyste, ul. Tarnowska 9, 11.",
+      "id": "b8aac304c38dcd07bc731790e59b0a1e"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Rudzka, Baraki, Krzesiny, Krzesiny-Pokrzywno-Garaszewo, Poznań, województwo wielkopolskie, 61-323, Polska",
+      "lat": 52.344351,
+      "lon": 16.9910125,
+      "start_time": "2026-12-10T08:30:00",
+      "end_time": "2026-12-10T11:30:00",
+      "original_description": "Poznań: ul. Rymanowska, ul. Rudzka 4D-P, od 6 do 20 parzyste, od 5 do 19 nieparzyste, ul. Krzesiny od 1 do 11 nieparzyste, od 2 do 10 parzyste, ul. Tarnowska 9, 11.",
+      "id": "3452eff6b2fe5bfb1c687348ddbbb9cd"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Rymanowska, Baraki, Krzesiny, Krzesiny-Pokrzywno-Garaszewo, Poznań, województwo wielkopolskie, 61-321, Polska",
+      "lat": 52.3434638,
+      "lon": 16.9878836,
+      "start_time": "2026-12-10T08:30:00",
+      "end_time": "2026-12-10T11:30:00",
+      "original_description": "Poznań: ul. Rymanowska, ul. Rudzka 4D-P, od 6 do 20 parzyste, od 5 do 19 nieparzyste, ul. Krzesiny od 1 do 11 nieparzyste, od 2 do 10 parzyste, ul. Tarnowska 9, 11.",
+      "id": "a1f92452496c02bcda39c5fdf0bed452"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Tarnowska, Krzesinki, Szczepankowo-Spławie-Krzesinki, Poznań, województwo wielkopolskie, 61-323, Polska",
+      "lat": 52.3398714,
+      "lon": 17.0032928,
+      "start_time": "2026-12-10T08:30:00",
+      "end_time": "2026-12-10T11:30:00",
+      "original_description": "Poznań: ul. Rymanowska, ul. Rudzka 4D-P, od 6 do 20 parzyste, od 5 do 19 nieparzyste, ul. Krzesiny od 1 do 11 nieparzyste, od 2 do 10 parzyste, ul. Tarnowska 9, 11.",
+      "id": "13377fd8e3b25aac5a9fcff7d460a687"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Milczańska, Osiedle Polanka, Łacina, Rataje, Poznań, województwo wielkopolskie, 61-350, Polska",
+      "lat": 52.3903549,
+      "lon": 16.9668053,
+      "start_time": "2026-12-10T08:30:00",
+      "end_time": "2026-12-10T13:30:00",
+      "original_description": "Poznań: ul. Milczańska 16M.",
+      "id": "6c6880b66eb467b9ad0b3d7fa8f151cd"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Baltazara Lewandowskiego, Morasko, Morasko-Radojewo, Poznań, województwo wielkopolskie, 61-680, Polska",
+      "lat": 52.4795048,
+      "lon": 16.9326226,
+      "start_time": "2026-12-11T08:30:00",
+      "end_time": "2026-12-11T11:30:00",
+      "original_description": "Poznań: ul. Jaśkowiaka od 1 do 13 nieparzyste, od 2 do 6 parzyste, ul. Lewandowskiego, ul. Morasko 55, 57, 90, 92, 94, 96, 96A, ul. Sióstr Misjonarek 5, 8.",
+      "id": "e9dd46f18ca7388a0a6867476092cd0e"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Jaśkowiaka, Franciszka Jaśkowiaka, Morasko, Morasko-Radojewo, Poznań, województwo wielkopolskie, 61-680, Polska",
+      "lat": 52.4886131,
+      "lon": 16.9147236,
+      "start_time": "2026-12-11T08:30:00",
+      "end_time": "2026-12-11T11:30:00",
+      "original_description": "Poznań: ul. Jaśkowiaka od 1 do 13 nieparzyste, od 2 do 6 parzyste, ul. Lewandowskiego, ul. Morasko 55, 57, 90, 92, 94, 96, 96A, ul. Sióstr Misjonarek 5, 8.",
+      "id": "95f5770f1dab0f5b695494bc2659f19e"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Morasko, Morasko-Radojewo, Poznań, województwo wielkopolskie, Polska",
+      "lat": 52.4892306,
+      "lon": 16.9095915,
+      "start_time": "2026-12-11T08:30:00",
+      "end_time": "2026-12-11T11:30:00",
+      "original_description": "Poznań: ul. Jaśkowiaka od 1 do 13 nieparzyste, od 2 do 6 parzyste, ul. Lewandowskiego, ul. Morasko 55, 57, 90, 92, 94, 96, 96A, ul. Sióstr Misjonarek 5, 8.",
+      "id": "f4d433fc1e465ee26d159fa0294a83fd"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Sióstr Misjonarek, Morasko, Morasko-Radojewo, Poznań, województwo wielkopolskie, 60-683, Polska",
+      "lat": 52.4896748,
+      "lon": 16.9078657,
+      "start_time": "2026-12-11T08:30:00",
+      "end_time": "2026-12-11T11:30:00",
+      "original_description": "Poznań: ul. Jaśkowiaka od 1 do 13 nieparzyste, od 2 do 6 parzyste, ul. Lewandowskiego, ul. Morasko 55, 57, 90, 92, 94, 96, 96A, ul. Sióstr Misjonarek 5, 8.",
+      "id": "b785c33dd21dad81e15c8f4038f28b18"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Huby Moraskie, Morasko, Morasko-Radojewo, Poznań, województwo wielkopolskie, 61-680, Polska",
+      "lat": 52.4795026,
+      "lon": 16.9188663,
+      "start_time": "2026-12-11T08:30:00",
+      "end_time": "2026-12-11T13:00:00",
+      "original_description": "Poznań: ul. Huby Moraskie 6, 6A-F, 7A, 8, 11, dz. 167/56.",
+      "id": "0de23fea598a9d4e23530d090acf4863"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Przełajowa, Stare Winogrady, Winogrady, Poznań, województwo wielkopolskie, 61-626, Polska",
+      "lat": 52.4260367,
+      "lon": 16.945752,
+      "start_time": "2026-12-11T08:30:00",
+      "end_time": "2026-12-11T13:00:00",
+      "original_description": "Poznań: ul. Przełajowa dz. 98 (stacja ładowania).",
+      "id": "b0bcee9b6896992ebd0ae30413ce2c2e"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Gorzysława, Huta Szkła Antoninek - Owens Illinois Polska, Antoninek, Antoninek-Zieliniec-Kobylepole, Poznań, województwo wielkopolskie, 61-057, Polska",
+      "lat": 52.4064525,
+      "lon": 17.0350047,
+      "start_time": "2026-12-14T08:30:00",
+      "end_time": "2026-12-14T11:30:00",
+      "original_description": "Poznań: ul. Gorzysława od 4 do 50 parzyste, ul. Radziwoja 7, 15, 21A, od 23 do 61 nieparzyste bez 43, ul. Janisławy 16, ul. Letnia.",
+      "id": "e2bda6b42aaca424efa6775d535df73e"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Janisławy, Główieniec, Antoninek, Antoninek-Zieliniec-Kobylepole, Poznań, województwo wielkopolskie, 61-057, Polska",
+      "lat": 52.4075551,
+      "lon": 17.029395,
+      "start_time": "2026-12-14T08:30:00",
+      "end_time": "2026-12-14T11:30:00",
+      "original_description": "Poznań: ul. Gorzysława od 4 do 50 parzyste, ul. Radziwoja 7, 15, 21A, od 23 do 61 nieparzyste bez 43, ul. Janisławy 16, ul. Letnia.",
+      "id": "003ca3a4b50194cbb8f1605ca22c73f4"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Letnia, Główieniec, Antoninek, Antoninek-Zieliniec-Kobylepole, Poznań, województwo wielkopolskie, 61-057, Polska",
+      "lat": 52.4056993,
+      "lon": 17.0349651,
+      "start_time": "2026-12-14T08:30:00",
+      "end_time": "2026-12-14T11:30:00",
+      "original_description": "Poznań: ul. Gorzysława od 4 do 50 parzyste, ul. Radziwoja 7, 15, 21A, od 23 do 61 nieparzyste bez 43, ul. Janisławy 16, ul. Letnia.",
+      "id": "7e4ca8aa2ebdc3b446d855dc870ff66d"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Radziwoja, Główieniec, Antoninek, Antoninek-Zieliniec-Kobylepole, Poznań, województwo wielkopolskie, 61-057, Polska",
+      "lat": 52.4072718,
+      "lon": 17.0286588,
+      "start_time": "2026-12-14T08:30:00",
+      "end_time": "2026-12-14T11:30:00",
+      "original_description": "Poznań: ul. Gorzysława od 4 do 50 parzyste, ul. Radziwoja 7, 15, 21A, od 23 do 61 nieparzyste bez 43, ul. Janisławy 16, ul. Letnia.",
+      "id": "32922282a52df2d7cd148df21f111544"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Pelplińska, Sytkowo, Smochowice, Krzyżowniki-Smochowice, Poznań, województwo wielkopolskie, 60-446, Polska",
+      "lat": 52.4274275,
+      "lon": 16.8225647,
+      "start_time": "2026-12-14T08:30:00",
+      "end_time": "2026-12-14T15:30:00",
+      "original_description": "Poznań: ul. Pelplińska od 13 do 35 nieparzyste, od 14 do 32 parzyste ul. Starogardzka od 2 do 62 parzyste, 53, 65, 69/71.",
+      "id": "ab2c3d08c5f9efe1e320111967785c80"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Starogardzka, Smochowice, Krzyżowniki-Smochowice, Poznań, województwo wielkopolskie, 60-446, Polska",
+      "lat": 52.4301083,
+      "lon": 16.8188474,
+      "start_time": "2026-12-14T08:30:00",
+      "end_time": "2026-12-14T15:30:00",
+      "original_description": "Poznań: ul. Pelplińska od 13 do 35 nieparzyste, od 14 do 32 parzyste ul. Starogardzka od 2 do 62 parzyste, 53, 65, 69/71.",
+      "id": "35eb23fca6edb8923f934d36da5ce1ff"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Skibowa, Szczepankowo, Szczepankowo-Spławie-Krzesinki, Poznań, województwo wielkopolskie, 61-310, Polska",
+      "lat": 52.3614483,
+      "lon": 17.0062785,
+      "start_time": "2026-12-15T08:00:00",
+      "end_time": "2026-12-15T14:00:00",
+      "original_description": "Poznań: ul. Szczepankowo 72B, 72D, ul. Skibowa 14, 16, 16A.",
+      "id": "fecf145814f34c4039be11570901123f"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Szczepankowo, Szczepankowo-Spławie-Krzesinki, Poznań, województwo wielkopolskie, Polska",
+      "lat": 52.3647399,
+      "lon": 17.0058453,
+      "start_time": "2026-12-15T08:00:00",
+      "end_time": "2026-12-15T14:00:00",
+      "original_description": "Poznań: ul. Szczepankowo 72B, 72D, ul. Skibowa 14, 16, 16A.",
+      "id": "5aceccbfc753b6d9f5d4efc0d3d73133"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Osiedle Kosmonautów, Winogrady, Poznań, województwo wielkopolskie, 61-642, Polska",
+      "lat": 52.4375448,
+      "lon": 16.9436717,
+      "start_time": "2026-12-15T08:00:00",
+      "end_time": "2026-12-15T14:30:00",
+      "original_description": "Poznań: os. Kosmonautów 13D-O, 25, 104A, 120.",
+      "id": "1a160d41aefca0490717eaf41ffa11e6"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Osiedle Pod Lipami, Nowe Winogrady Południe, Osiedle Kosmonautów, Winogrady, Poznań, województwo wielkopolskie, Polska",
+      "lat": 52.4311717,
+      "lon": 16.9408841,
+      "start_time": "2026-12-15T08:00:00",
+      "end_time": "2026-12-15T15:00:00",
+      "original_description": "Poznań: os. Pod Lipami 13E-Ł.",
+      "id": "27377ab17903c7178e363239a542f825"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Jasna Rola, Naramowice, Poznań, województwo wielkopolskie, 61-609, Polska",
+      "lat": 52.4542749,
+      "lon": 16.941773,
+      "start_time": "2026-12-15T08:30:00",
+      "end_time": "2026-12-15T11:30:00",
+      "original_description": "Poznań: ul. Rubież od 1 do 17 nieparzyste, 21A-B, od 23 do 31 nieparzyste, 2, 2A, 4, 4A, 6, 8, 18, 20, ul. Jasna Rola od 2 do 8 parzyste, ul. Naramowicka od 164 do 172 parzyste, 197, 199, 201.",
+      "id": "d51108c0dec41e9581685e797cc72b6d"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Naramowicka, Szeląg, Nowe Winogrady Południe, Winogrady, Poznań, województwo wielkopolskie, 60-001, Polska",
+      "lat": 52.4294534,
+      "lon": 16.9466555,
+      "start_time": "2026-12-15T08:30:00",
+      "end_time": "2026-12-15T11:30:00",
+      "original_description": "Poznań: ul. Rubież od 1 do 17 nieparzyste, 21A-B, od 23 do 31 nieparzyste, 2, 2A, 4, 4A, 6, 8, 18, 20, ul. Jasna Rola od 2 do 8 parzyste, ul. Naramowicka od 164 do 172 parzyste, 197, 199, 201.",
+      "id": "e7d9b516e4ba67ebac556c42d922bca7"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Rubież, Osiedle Za Fortem, Naramowice, Poznań, województwo wielkopolskie, 61-619, Polska",
+      "lat": 52.4492865,
+      "lon": 16.9505211,
+      "start_time": "2026-12-15T08:30:00",
+      "end_time": "2026-12-15T11:30:00",
+      "original_description": "Poznań: ul. Rubież od 1 do 17 nieparzyste, 21A-B, od 23 do 31 nieparzyste, 2, 2A, 4, 4A, 6, 8, 18, 20, ul. Jasna Rola od 2 do 8 parzyste, ul. Naramowicka od 164 do 172 parzyste, 197, 199, 201.",
+      "id": "61f7576cc3cb3a16e7c1192f1967a87c"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Skibowa, Szczepankowo, Szczepankowo-Spławie-Krzesinki, Poznań, województwo wielkopolskie, 61-310, Polska",
+      "lat": 52.3614483,
+      "lon": 17.0062785,
+      "start_time": "2026-12-15T08:30:00",
+      "end_time": "2026-12-15T11:30:00",
+      "original_description": "Poznań: ul. Skibowa od 15 do 33 nieparzyste, 33A, od 20 do 30 parzyste, 32B.",
+      "id": "da8945a0f7176d845c1ed3cd14a35832"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Biblioteka Uniwersytecka, Franciszka Ratajczaka, Święty Marcin, Stare Miasto, Poznań, województwo wielkopolskie, 61-816, Polska",
+      "lat": 52.4068379,
+      "lon": 16.9252304,
+      "start_time": "2026-12-15T08:30:00",
+      "end_time": "2026-12-15T16:30:00",
+      "original_description": "Poznań: ul. Ratajczaka 18E, 20, 22, 24, 26/5, 26/6, 26/7, 26/8.",
+      "id": "598925d0b5d30f27fbea3f1e93b78c6c"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Pelplińska, Sytkowo, Smochowice, Krzyżowniki-Smochowice, Poznań, województwo wielkopolskie, 60-446, Polska",
+      "lat": 52.4274275,
+      "lon": 16.8225647,
+      "start_time": "2026-12-16T08:30:00",
+      "end_time": "2026-12-16T15:30:00",
+      "original_description": "Poznań: ul. Pelplińska od 13 do 35 nieparzyste, od 14 do 32 parzyste ul. Starogardzka od 2 do 62 parzyste, 53, 65, 69/71.",
+      "id": "d7a744c389d5415b73dd9ccd701db8d3"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Starogardzka, Smochowice, Krzyżowniki-Smochowice, Poznań, województwo wielkopolskie, 60-446, Polska",
+      "lat": 52.4301083,
+      "lon": 16.8188474,
+      "start_time": "2026-12-16T08:30:00",
+      "end_time": "2026-12-16T15:30:00",
+      "original_description": "Poznań: ul. Pelplińska od 13 do 35 nieparzyste, od 14 do 32 parzyste ul. Starogardzka od 2 do 62 parzyste, 53, 65, 69/71.",
+      "id": "6b772d32852a3d18859c53ff2613d26d"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Osiedle Pod Lipami, Nowe Winogrady Południe, Osiedle Kosmonautów, Winogrady, Poznań, województwo wielkopolskie, Polska",
+      "lat": 52.4311717,
+      "lon": 16.9408841,
+      "start_time": "2026-12-17T08:00:00",
+      "end_time": "2026-12-17T15:00:00",
+      "original_description": "Poznań: os. Pod Lipami 15.",
+      "id": "bd3e561fd574508ecfee4fbc8633ad44"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Daliowa, Kwiatowe, Poznań, województwo wielkopolskie, 60-175, Polska",
+      "lat": 52.3899001,
+      "lon": 16.8101651,
+      "start_time": "2026-12-17T08:30:00",
+      "end_time": "2026-12-17T14:30:00",
+      "original_description": "Skórzewo: ul. Szarotkowa od 145 do 175 nieparzyste, 200, 202, ul. Lniana, ul. Sadowa od 24 do 30 parzyste, 38, 40.\nPoznań: ul. Szarotkowa 141B, 143, od 174 do 184 parzyste, 188, ul. Nagietkowa 37, 39, ul. Lotosowa od 21 do 43, ul. Daliowa 43, 46.",
+      "id": "5f141ad959315c7d03e5b88f16a1ca40"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Dmowskiego, Romana Dmowskiego, Górczyn, Poznań, województwo wielkopolskie, 60-204, Polska",
+      "lat": 52.3850194,
+      "lon": 16.8943797,
+      "start_time": "2026-12-17T08:30:00",
+      "end_time": "2026-12-17T14:30:00",
+      "original_description": "Poznań: ul. Dmowskiego 62, ul. Hetmańska 56, 58A, 62.",
+      "id": "a074386743038134241c3d4fda0a5943"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Hetmańska, Łęgi Dębińskie, Wilda, Poznań, województwo wielkopolskie, 61-501, Polska",
+      "lat": 52.3830471,
+      "lon": 16.9258024,
+      "start_time": "2026-12-17T08:30:00",
+      "end_time": "2026-12-17T14:30:00",
+      "original_description": "Poznań: ul. Dmowskiego 62, ul. Hetmańska 56, 58A, 62.",
+      "id": "66bf3520de442f37248c91d39176d9ba"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Lotosowa, Osiedle Kwiatowe, Poznań, gmina Dopiewo, powiat poznański, województwo wielkopolskie, 60-175, Polska",
+      "lat": 52.3886622,
+      "lon": 16.8092372,
+      "start_time": "2026-12-17T08:30:00",
+      "end_time": "2026-12-17T14:30:00",
+      "original_description": "Skórzewo: ul. Szarotkowa od 145 do 175 nieparzyste, 200, 202, ul. Lniana, ul. Sadowa od 24 do 30 parzyste, 38, 40.\nPoznań: ul. Szarotkowa 141B, 143, od 174 do 184 parzyste, 188, ul. Nagietkowa 37, 39, ul. Lotosowa od 21 do 43, ul. Daliowa 43, 46.",
+      "id": "25d5eadadffed1f5bfe306c1c7997232"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Nagietkowa, Osiedle Kwiatowe, Poznań, gmina Dopiewo, powiat poznański, województwo wielkopolskie, 60-175, Polska",
+      "lat": 52.3882097,
+      "lon": 16.8099544,
+      "start_time": "2026-12-17T08:30:00",
+      "end_time": "2026-12-17T14:30:00",
+      "original_description": "Skórzewo: ul. Szarotkowa od 145 do 175 nieparzyste, 200, 202, ul. Lniana, ul. Sadowa od 24 do 30 parzyste, 38, 40.\nPoznań: ul. Szarotkowa 141B, 143, od 174 do 184 parzyste, 188, ul. Nagietkowa 37, 39, ul. Lotosowa od 21 do 43, ul. Daliowa 43, 46.",
+      "id": "61b5183d147ab5c94d147a687fc88ef5"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Szarotkowa, Osiedle Kwiatowe, Poznań, gmina Dopiewo, powiat poznański, województwo wielkopolskie, 60-175, Polska",
+      "lat": 52.3839374,
+      "lon": 16.8128112,
+      "start_time": "2026-12-17T08:30:00",
+      "end_time": "2026-12-17T14:30:00",
+      "original_description": "Skórzewo: ul. Szarotkowa od 145 do 175 nieparzyste, 200, 202, ul. Lniana, ul. Sadowa od 24 do 30 parzyste, 38, 40.\nPoznań: ul. Szarotkowa 141B, 143, od 174 do 184 parzyste, 188, ul. Nagietkowa 37, 39, ul. Lotosowa od 21 do 43, ul. Daliowa 43, 46.",
+      "id": "6e22c69da4f3edb1879975a93cd2c9a8"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Bułgarska, Kasztelanów, Grunwald Południe, Poznań, województwo wielkopolskie, 60-325, Polska",
+      "lat": 52.3962032,
+      "lon": 16.8622017,
+      "start_time": "2026-12-17T08:30:00",
+      "end_time": "2026-12-17T16:30:00",
+      "original_description": "Poznań: ul. Bułgarska 115, 117, myjnia. auto serwis.",
+      "id": "143153866ec14d9f8e5499d70bbe5745"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Grunwaldzka, Pogodno, Grunwald Południe, Grunwald, Poznań, województwo wielkopolskie, 60-329, Polska",
+      "lat": 52.398272,
+      "lon": 16.8735956,
+      "start_time": "2026-12-18T08:00:00",
+      "end_time": "2026-12-18T14:00:00",
+      "original_description": "Poznań: ul. Grunwaldzka od 85 do 119 nieparzyste, ul. Marszałkowska od 1 do 25 nieparzyste, od 2 do 10A parzyste, ul. Kanclerska, ul. Podstolińska bez 13, Cześnikowska 1A-C, 8, 9, od 3 do 15 nieparzyste, 19A, ul. Kasztelańska 18, ul. Senatorska 18, 23, ul. Podkomorska 30, 31.",
+      "id": "4660f5767a8d591df0d41d4a67f875df"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Kanclerska, Kasztelanów, Grunwald Południe, Poznań, województwo wielkopolskie, 60-345, Polska",
+      "lat": 52.4016994,
+      "lon": 16.8717044,
+      "start_time": "2026-12-18T08:00:00",
+      "end_time": "2026-12-18T14:00:00",
+      "original_description": "Poznań: ul. Grunwaldzka od 85 do 119 nieparzyste, ul. Marszałkowska od 1 do 25 nieparzyste, od 2 do 10A parzyste, ul. Kanclerska, ul. Podstolińska bez 13, Cześnikowska 1A-C, 8, 9, od 3 do 15 nieparzyste, 19A, ul. Kasztelańska 18, ul. Senatorska 18, 23, ul. Podkomorska 30, 31.",
+      "id": "eb5a5981502a4bc45375b97c179d0a63"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Kasztelańska, Kasztelanów, Grunwald Południe, Poznań, województwo wielkopolskie, 60-325, Polska",
+      "lat": 52.397075,
+      "lon": 16.8643292,
+      "start_time": "2026-12-18T08:00:00",
+      "end_time": "2026-12-18T14:00:00",
+      "original_description": "Poznań: ul. Grunwaldzka od 85 do 119 nieparzyste, ul. Marszałkowska od 1 do 25 nieparzyste, od 2 do 10A parzyste, ul. Kanclerska, ul. Podstolińska bez 13, Cześnikowska 1A-C, 8, 9, od 3 do 15 nieparzyste, 19A, ul. Kasztelańska 18, ul. Senatorska 18, 23, ul. Podkomorska 30, 31.",
+      "id": "cda3c348d49c90ce311ae449fa365d9f"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Marszałkowska, Kasztelanów, Grunwald Południe, Poznań, województwo wielkopolskie, 60-327, Polska",
+      "lat": 52.4003519,
+      "lon": 16.8670496,
+      "start_time": "2026-12-18T08:00:00",
+      "end_time": "2026-12-18T14:00:00",
+      "original_description": "Poznań: ul. Grunwaldzka od 85 do 119 nieparzyste, ul. Marszałkowska od 1 do 25 nieparzyste, od 2 do 10A parzyste, ul. Kanclerska, ul. Podstolińska bez 13, Cześnikowska 1A-C, 8, 9, od 3 do 15 nieparzyste, 19A, ul. Kasztelańska 18, ul. Senatorska 18, 23, ul. Podkomorska 30, 31.",
+      "id": "338a749fa090a09b9f402e60722b54a2"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Podkomorska, Kasztelanów, Grunwald Południe, Poznań, województwo wielkopolskie, 60-327, Polska",
+      "lat": 52.4012336,
+      "lon": 16.8681331,
+      "start_time": "2026-12-18T08:00:00",
+      "end_time": "2026-12-18T14:00:00",
+      "original_description": "Poznań: ul. Grunwaldzka od 85 do 119 nieparzyste, ul. Marszałkowska od 1 do 25 nieparzyste, od 2 do 10A parzyste, ul. Kanclerska, ul. Podstolińska bez 13, Cześnikowska 1A-C, 8, 9, od 3 do 15 nieparzyste, 19A, ul. Kasztelańska 18, ul. Senatorska 18, 23, ul. Podkomorska 30, 31.",
+      "id": "9bf076f435dfa00efc987b58c97f4aef"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Senatorska, Kasztelanów, Grunwald Południe, Poznań, województwo wielkopolskie, 60-330, Polska",
+      "lat": 52.3988822,
+      "lon": 16.8679596,
+      "start_time": "2026-12-18T08:00:00",
+      "end_time": "2026-12-18T14:00:00",
+      "original_description": "Poznań: ul. Grunwaldzka od 85 do 119 nieparzyste, ul. Marszałkowska od 1 do 25 nieparzyste, od 2 do 10A parzyste, ul. Kanclerska, ul. Podstolińska bez 13, Cześnikowska 1A-C, 8, 9, od 3 do 15 nieparzyste, 19A, ul. Kasztelańska 18, ul. Senatorska 18, 23, ul. Podkomorska 30, 31.",
+      "id": "db6c17d792584cb24bc7644b3d75e2e1"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Bystra, Starołęka, Starołęka Mała, Starołęka-Minikowo-Marlewo, Poznań, województwo wielkopolskie, 61-362, Polska",
+      "lat": 52.3696319,
+      "lon": 16.9383825,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-04T01:00:00",
+      "original_description": "Poznań ul. Bystra 10, 10A, 10B, 12, 14, 14 A  / 1, 14 A/2, 16, 19, 20, 20A, 21, 22, 23, 24, 25, 25A, 26, 27, 28, 29, 30, 31, 32, 33, 33 A, 33A, 33B, 33C, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 45 A, 46, 47, 47 A, 47 B, 50, 57, 8, 8 c, 8A, 8B, 9-11, 9/11, ul. Forteczna /OBODRZY, 1, 1 U, 12, 14, 14 A, 14A, 17, 19, 19A, 1A, 2, 21, 23, 27, 29, 29A, 29B, 2A, 31, 33, 34, 34A, 35, 37, 39, 39A, 40, 41, 42, 43, 44, 44 A, 45, 46, 47, 49, 51, 53, OKOPOWA, ul. Starołęcka -RONDO, /Głuszyna, /KSIAZEC, /KSIĄŻĘC, /KSIĄŻĘCA, /Skoczows, /Stomil, 1, 102 A, 102A, 108, 109b, 109B, 11, 110 B, 110 i, 110B, 110C, 110D, 110E, 110F, 110G, 110H, 110I, 110J, 113, 114, 114A, 116, 119, 125, 126, 129, 13, 130, 132/134, 135, 137, 138, 139, 139A, 142, 145, 145A, 147, 149, 160, 160A, 160B, 162, 164, 164 B, 165, 166A, 168, 170, 170A, 174, 177, 178, 180, 181, 181A, 183, 184, 186, 186 A, 188, 189, 19, 19 dz.59ba, 190, 190 A, 191, 192, 192A, 193, 194, 195, 196, 196 A, 197, 198, 198A, 199, 2/4, 2/8, 200, 201, 202, 202 M 6, 202A, 204, 205, 206, 207, 208, 209, 209 A, 210, 212, 213, 214, 216, 217, 218, 219, 220, 220A, 221, 222, 224, 225, 226, 227, 228, 231dz. nr, 232, 233, 235, 238, 238A, 240, 244, 245, 246, 248, 250, 250A, 251, 252, 253, 254, 255, 256, 257, 259, 261, 263A, 265, 267, 269, 269A, 271, 273, 274, 275, 276, 278, 279, 298, 2a, 3 / MAYA, 33, 34, 34/36, 34A, 35, 36, 36/38, 36C, 36D, 36E, 37, 38, 39, 41, 42, 42 B, 42A, 42B, 42C, 42d, 43, 44, 44 A, 44/B, 44A, 44B, 45, 46, 46A, 47, 48, 48 A, 49, 50, 50C, 52, 56, 57, 57 A, 57 G, 57 PKP, 57-PRZY PK, 57B, 57D, 57D-DZ38, 57e, 57PRZY PKP, 58, 58 A, 58/7, 58/8, 60, 60A, 60B, 61A, 63 B, 64, 66, 67, 68, 68-ADM, 7, 70, 72, 73, 73A, 74, 76, 78, 79, 80, 80B, 81, 81 A, 82, 83, 83 A, 83a, 83A, 83B, 84, 85, 85 B, 85a, 85A, 86, 87, 88, 88 A, 88/4, 89 B, 89A, 9, 91  C, 91 A, 91 B, 91D, 92A, 93, 95, 97, DWORZEC P, KSIĄŻĘCA, PAW. 2, PĘTLA.",
+      "id": "4ea9b4a29ac7d751b8340df8b5d6fd74"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Zajezdnia tramwajowa Forteczna, Starołęka Mała, Starołęka-Minikowo-Marlewo, Poznań, województwo wielkopolskie, 61-361, Polska",
+      "lat": 52.3678997,
+      "lon": 16.9339407,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-04T01:00:00",
+      "original_description": "Poznań ul. Bystra 10, 10A, 10B, 12, 14, 14 A  / 1, 14 A/2, 16, 19, 20, 20A, 21, 22, 23, 24, 25, 25A, 26, 27, 28, 29, 30, 31, 32, 33, 33 A, 33A, 33B, 33C, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 45 A, 46, 47, 47 A, 47 B, 50, 57, 8, 8 c, 8A, 8B, 9-11, 9/11, ul. Forteczna /OBODRZY, 1, 1 U, 12, 14, 14 A, 14A, 17, 19, 19A, 1A, 2, 21, 23, 27, 29, 29A, 29B, 2A, 31, 33, 34, 34A, 35, 37, 39, 39A, 40, 41, 42, 43, 44, 44 A, 45, 46, 47, 49, 51, 53, OKOPOWA, ul. Starołęcka -RONDO, /Głuszyna, /KSIAZEC, /KSIĄŻĘC, /KSIĄŻĘCA, /Skoczows, /Stomil, 1, 102 A, 102A, 108, 109b, 109B, 11, 110 B, 110 i, 110B, 110C, 110D, 110E, 110F, 110G, 110H, 110I, 110J, 113, 114, 114A, 116, 119, 125, 126, 129, 13, 130, 132/134, 135, 137, 138, 139, 139A, 142, 145, 145A, 147, 149, 160, 160A, 160B, 162, 164, 164 B, 165, 166A, 168, 170, 170A, 174, 177, 178, 180, 181, 181A, 183, 184, 186, 186 A, 188, 189, 19, 19 dz.59ba, 190, 190 A, 191, 192, 192A, 193, 194, 195, 196, 196 A, 197, 198, 198A, 199, 2/4, 2/8, 200, 201, 202, 202 M 6, 202A, 204, 205, 206, 207, 208, 209, 209 A, 210, 212, 213, 214, 216, 217, 218, 219, 220, 220A, 221, 222, 224, 225, 226, 227, 228, 231dz. nr, 232, 233, 235, 238, 238A, 240, 244, 245, 246, 248, 250, 250A, 251, 252, 253, 254, 255, 256, 257, 259, 261, 263A, 265, 267, 269, 269A, 271, 273, 274, 275, 276, 278, 279, 298, 2a, 3 / MAYA, 33, 34, 34/36, 34A, 35, 36, 36/38, 36C, 36D, 36E, 37, 38, 39, 41, 42, 42 B, 42A, 42B, 42C, 42d, 43, 44, 44 A, 44/B, 44A, 44B, 45, 46, 46A, 47, 48, 48 A, 49, 50, 50C, 52, 56, 57, 57 A, 57 G, 57 PKP, 57-PRZY PK, 57B, 57D, 57D-DZ38, 57e, 57PRZY PKP, 58, 58 A, 58/7, 58/8, 60, 60A, 60B, 61A, 63 B, 64, 66, 67, 68, 68-ADM, 7, 70, 72, 73, 73A, 74, 76, 78, 79, 80, 80B, 81, 81 A, 82, 83, 83 A, 83a, 83A, 83B, 84, 85, 85 B, 85a, 85A, 86, 87, 88, 88 A, 88/4, 89 B, 89A, 9, 91  C, 91 A, 91 B, 91D, 92A, 93, 95, 97, DWORZEC P, KSIĄŻĘCA, PAW. 2, PĘTLA.",
+      "id": "490f01df388794bed30f35f1b9bb4088"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Starołęcka, Starołęka Mała, Starołęka-Minikowo-Marlewo, Poznań, województwo wielkopolskie, 61-168, Polska",
+      "lat": 52.3777391,
+      "lon": 16.9414808,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-04T02:30:00",
+      "original_description": "Poznań ul. Starołęcka 310, 310C, 311, 312, 312 B, 312A, 313, 315, 317, 319, 321.",
+      "id": "cf3f86b7d2806618931688b870b447b9"
+    }
+  ]
+}
