@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-05T11:03:28.503293+00:00",
+  "last_update": "2026-12-05T11:13:33.473335+00:00",
   "outages": [
     {
       "type": "planned",
@@ -1190,6 +1190,36 @@
       "end_time": "2026-12-05T13:30:00",
       "original_description": "Poznań ul. Kazimierza Jarochowskiego (Arena), ul. Wojciecha Bogusławskiego 11, 16, 16A, 18, 18 A, 18A.",
       "id": "fa047feaf8fb18e6a9bdf35181212275"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Emilii Sczanieckiej, Łazarz, Poznań, województwo wielkopolskie, 60-001, Polska",
+      "lat": 52.3942967,
+      "lon": 16.8976266,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-05T14:30:00",
+      "original_description": "Poznań ul. Emilii Sczanieckiej 14A, 14A/5, 16, 8 adm. I, 8 C, 8 D, 8 E, 8 F, 8C lok.106, 8C lok.107, 8D lok.108, 8D lok.109, 8E lok.110, ul. Kazimierza Jarochowskiego (Arena), /PARK KASP, ul. Wojciecha Bogusławskiego 10, 11, 12, 12A, 14, 16, 16A, 18, 18 A, 18A.",
+      "id": "ee2aa5d9f23ac0a9c935cdc9a5b06f59"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Kazimierza Jarochowskiego, Łazarz, Poznań, województwo wielkopolskie, 60-001, Polska",
+      "lat": 52.3961127,
+      "lon": 16.894134,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-05T14:30:00",
+      "original_description": "Poznań ul. Emilii Sczanieckiej 14A, 14A/5, 16, 8 adm. I, 8 C, 8 D, 8 E, 8 F, 8C lok.106, 8C lok.107, 8D lok.108, 8D lok.109, 8E lok.110, ul. Kazimierza Jarochowskiego (Arena), /PARK KASP, ul. Wojciecha Bogusławskiego 10, 11, 12, 12A, 14, 16, 16A, 18, 18 A, 18A.",
+      "id": "5455a28fe6a451afe0e2c8921724fd43"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Wojciecha Bogusławskiego, Łazarz, Poznań, województwo wielkopolskie, 60-257, Polska",
+      "lat": 52.3921337,
+      "lon": 16.892981,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-05T14:30:00",
+      "original_description": "Poznań ul. Emilii Sczanieckiej 14A, 14A/5, 16, 8 adm. I, 8 C, 8 D, 8 E, 8 F, 8C lok.106, 8C lok.107, 8D lok.108, 8D lok.109, 8E lok.110, ul. Kazimierza Jarochowskiego (Arena), /PARK KASP, ul. Wojciecha Bogusławskiego 10, 11, 12, 12A, 14, 16, 16A, 18, 18 A, 18A.",
+      "id": "9841fbe93f69ca3d064155518d109862"
     }
   ]
 }
