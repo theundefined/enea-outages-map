@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-06T11:09:21.437051+00:00",
+  "last_update": "2026-12-06T11:19:25.838985+00:00",
   "outages": [
     {
       "type": "planned",
@@ -1320,6 +1320,66 @@
       "end_time": "2026-12-06T13:00:00",
       "original_description": "Poznań ul. Starołęcka 310, 310C, 311, 312, 312 B, 312A, 313, 315, 317, 319, 321.",
       "id": "61fb45ef8062214a4a040f550d8c231c"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Chryzantemowa, Junikowo, Poznań, województwo wielkopolskie, 60-175, Polska",
+      "lat": 52.3913769,
+      "lon": 16.8189066,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-06T18:00:00",
+      "original_description": "Poznań ul. Chryzantemowa 10, 12, 4, 6, 8, 8A, ul. Floksowa 53, ul. Malwowa 100, 102, 106, 108, 127, 129, 131, 133, 135, 137, 139, 141, 143, 145, 145A, 147, 86, 88, 90, 90A, 92, 96, 98, ul. Sasankowa 1, ul. Storczykowa 1, 11, 13, 15, 3, 4, 7, 8, 9, ul. Tulipanowa 1, 2, 3, 4, 5, 5A, 6, 7, 8, 9.",
+      "id": "fcf8b19bfc12dbf5848cfd077e86e24a"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Floksowa, Kwiatowe, Poznań, województwo wielkopolskie, 60-175, Polska",
+      "lat": 52.3851886,
+      "lon": 16.8162566,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-06T18:00:00",
+      "original_description": "Poznań ul. Chryzantemowa 10, 12, 4, 6, 8, 8A, ul. Floksowa 53, ul. Malwowa 100, 102, 106, 108, 127, 129, 131, 133, 135, 137, 139, 141, 143, 145, 145A, 147, 86, 88, 90, 90A, 92, 96, 98, ul. Sasankowa 1, ul. Storczykowa 1, 11, 13, 15, 3, 4, 7, 8, 9, ul. Tulipanowa 1, 2, 3, 4, 5, 5A, 6, 7, 8, 9.",
+      "id": "f4c75d855cacb94d8527dcfe6c9ed570"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Malwowa, Osiedle Kwiatowe, Poznań, województwo wielkopolskie, 60-175, Polska",
+      "lat": 52.3853433,
+      "lon": 16.8236995,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-06T18:00:00",
+      "original_description": "Poznań ul. Chryzantemowa 10, 12, 4, 6, 8, 8A, ul. Floksowa 53, ul. Malwowa 100, 102, 106, 108, 127, 129, 131, 133, 135, 137, 139, 141, 143, 145, 145A, 147, 86, 88, 90, 90A, 92, 96, 98, ul. Sasankowa 1, ul. Storczykowa 1, 11, 13, 15, 3, 4, 7, 8, 9, ul. Tulipanowa 1, 2, 3, 4, 5, 5A, 6, 7, 8, 9.",
+      "id": "5fde0ba45ad3745e077481531b6f3bd2"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Sasankowa, Kwiatowe, Poznań, województwo wielkopolskie, 60-175, Polska",
+      "lat": 52.3872832,
+      "lon": 16.8123568,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-06T18:00:00",
+      "original_description": "Poznań ul. Chryzantemowa 10, 12, 4, 6, 8, 8A, ul. Floksowa 53, ul. Malwowa 100, 102, 106, 108, 127, 129, 131, 133, 135, 137, 139, 141, 143, 145, 145A, 147, 86, 88, 90, 90A, 92, 96, 98, ul. Sasankowa 1, ul. Storczykowa 1, 11, 13, 15, 3, 4, 7, 8, 9, ul. Tulipanowa 1, 2, 3, 4, 5, 5A, 6, 7, 8, 9.",
+      "id": "1e965431935d644cc943836b2407b100"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Storczykowa, Kwiatowe, Poznań, województwo wielkopolskie, 60-175, Polska",
+      "lat": 52.3873513,
+      "lon": 16.8147797,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-06T18:00:00",
+      "original_description": "Poznań ul. Chryzantemowa 10, 12, 4, 6, 8, 8A, ul. Floksowa 53, ul. Malwowa 100, 102, 106, 108, 127, 129, 131, 133, 135, 137, 139, 141, 143, 145, 145A, 147, 86, 88, 90, 90A, 92, 96, 98, ul. Sasankowa 1, ul. Storczykowa 1, 11, 13, 15, 3, 4, 7, 8, 9, ul. Tulipanowa 1, 2, 3, 4, 5, 5A, 6, 7, 8, 9.",
+      "id": "ecaec5dc0718ec561d7a567d343148cb"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Tulipanowa, Kwiatowe, Poznań, województwo wielkopolskie, 60-175, Polska",
+      "lat": 52.3876508,
+      "lon": 16.8142466,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-06T18:00:00",
+      "original_description": "Poznań ul. Chryzantemowa 10, 12, 4, 6, 8, 8A, ul. Floksowa 53, ul. Malwowa 100, 102, 106, 108, 127, 129, 131, 133, 135, 137, 139, 141, 143, 145, 145A, 147, 86, 88, 90, 90A, 92, 96, 98, ul. Sasankowa 1, ul. Storczykowa 1, 11, 13, 15, 3, 4, 7, 8, 9, ul. Tulipanowa 1, 2, 3, 4, 5, 5A, 6, 7, 8, 9.",
+      "id": "821905e2a055db7cc290a23022f21b35"
     }
   ]
 }
