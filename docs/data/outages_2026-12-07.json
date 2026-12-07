@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-07T08:18:02.586565+00:00",
+  "last_update": "2026-12-07T08:28:08.011987+00:00",
   "outages": [
     {
       "type": "planned",
@@ -890,6 +890,16 @@
       "end_time": "2026-12-18T14:00:00",
       "original_description": "Poznań: ul. Grunwaldzka od 85 do 119 nieparzyste, ul. Marszałkowska od 1 do 25 nieparzyste, od 2 do 10A parzyste, ul. Kanclerska, ul. Podstolińska bez 13, Cześnikowska 1A-C, 8, 9, od 3 do 15 nieparzyste, 19A, ul. Kasztelańska 18, ul. Senatorska 18, 23, ul. Podkomorska 30, 31.",
       "id": "db6c17d792584cb24bc7644b3d75e2e1"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Szczepankowo, Szczepankowo-Spławie-Krzesinki, Poznań, województwo wielkopolskie, Polska",
+      "lat": 52.3647399,
+      "lon": 17.0058453,
+      "start_time": "2026-12-18T08:30:00",
+      "end_time": "2026-12-18T14:30:00",
+      "original_description": "Poznań: ul. Szczepankowo 89, 72B-C, od 74 do 92 parzyste bez 82A-K, 84A-K, 92A.",
+      "id": "9d36c4fae77adba9a6337bbf05321a10"
     },
     {
       "type": "unplanned",
