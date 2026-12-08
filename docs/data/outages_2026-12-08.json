@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-08T05:26:33.541860+00:00",
+  "last_update": "2026-12-08T05:36:37.640812+00:00",
   "outages": [
     {
       "type": "planned",
@@ -830,6 +830,16 @@
       "end_time": "2026-12-08T07:00:00",
       "original_description": "Poznań ul. Starołęcka 310, 310C, 311, 312, 312 B, 312A, 313, 315, 317, 319, 321.",
       "id": "12ebf4685d16437c288dd1bad580a9fc"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Gromadzka, Osiedle Na Murawie, Stare Winogrady, Winogrady, Poznań, województwo wielkopolskie, 60-001, Polska",
+      "lat": 52.4275421,
+      "lon": 16.9374257,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-08T08:00:00",
+      "original_description": "Poznań ul. Gromadzka 14A.",
+      "id": "6170525540a186de2a14ebb010ceeafd"
     }
   ]
 }
