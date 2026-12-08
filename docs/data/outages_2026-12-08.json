@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-08T08:17:49.909755+00:00",
+  "last_update": "2026-12-08T08:27:54.134917+00:00",
   "outages": [
     {
       "type": "planned",
@@ -802,6 +802,36 @@
       "id": "9d36c4fae77adba9a6337bbf05321a10"
     },
     {
+      "type": "planned",
+      "geocoded_address": "Górecka, Dębiec, Świerczewo, Poznań, województwo wielkopolskie, 61-424, Polska",
+      "lat": 52.3718577,
+      "lon": 16.8928666,
+      "start_time": "2026-12-29T08:30:00",
+      "end_time": "2026-12-29T11:30:00",
+      "original_description": "Poznań: ul. Krauthofera 55, 55A-U, od 40 do 56A parzyste , ul. Wrońskiego 9/2, ul. Górecka 26, 26A-B, 28.",
+      "id": "b7a6de4b4af4b5e69721a8ba83803355"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Józefa Wrońskiego, Górczyn, Poznań, województwo wielkopolskie, 60-203, Polska",
+      "lat": 52.3852404,
+      "lon": 16.8961853,
+      "start_time": "2026-12-29T08:30:00",
+      "end_time": "2026-12-29T11:30:00",
+      "original_description": "Poznań: ul. Krauthofera 55, 55A-U, od 40 do 56A parzyste , ul. Wrońskiego 9/2, ul. Górecka 26, 26A-B, 28.",
+      "id": "3a2d2304dda27eb1d6d8d7b716ca402e"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Krauthofera, Romana Dmowskiego, Górczyn, Poznań, województwo wielkopolskie, 60-204, Polska",
+      "lat": 52.3850484,
+      "lon": 16.8944095,
+      "start_time": "2026-12-29T08:30:00",
+      "end_time": "2026-12-29T11:30:00",
+      "original_description": "Poznań: ul. Krauthofera 55, 55A-U, od 40 do 56A parzyste , ul. Wrońskiego 9/2, ul. Górecka 26, 26A-B, 28.",
+      "id": "1da8a142a9776db88beedcabe8cfa44c"
+    },
+    {
       "type": "unplanned",
       "geocoded_address": "Piaśnicka, Osiedle Lecha, Chartowo, Poznań, województwo wielkopolskie, 61-299, Polska",
       "lat": 52.3913994,
@@ -900,6 +930,16 @@
       "end_time": "2026-12-08T09:30:00",
       "original_description": "Poznań ul. Gromadzka 14A.",
       "id": "5b4d3e09ef34b9f78a61803a7040ff9e"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Gromadzka, Osiedle Na Murawie, Stare Winogrady, Winogrady, Poznań, województwo wielkopolskie, 60-001, Polska",
+      "lat": 52.4275421,
+      "lon": 16.9374257,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-08T11:00:00",
+      "original_description": "Poznań ul. Gromadzka 14A.",
+      "id": "9cf1ab07c1f5308f9c1a82b75515ac3c"
     },
     {
       "type": "unplanned",
