@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-09T16:57:57.111547+00:00",
+  "last_update": "2026-12-09T17:08:03.222069+00:00",
   "outages": [
     {
       "type": "planned",
@@ -910,6 +910,76 @@
       "end_time": "2026-12-09T19:00:00",
       "original_description": "Poznań ul. Gromadzka 14A.",
       "id": "d28da79d17d63f2775825082225ead2c"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Adama Grześkiewicza, Świerczewo, Poznań, województwo wielkopolskie, 61-414, Polska",
+      "lat": 52.3655068,
+      "lon": 16.8869699,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-09T20:30:00",
+      "original_description": "Poznań ul. Adama Grześkiewicza 1, 2, 3, 4, 5, 6, 6a, 7, 8, 8A, ul. Bohdana Winiarskiego 37, 39, 41, 43, 45, 47, 49, 51, 53, 55, 56, ul. Hugona Kołłątaja 27, 29, 31, 33, 35, 37, 39, 41, 41A, 43, 45, 47, 47C, 49, 50, 52, 53, 54, 55, 56, 58, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, ul. Ignacego Krasickiego 100, 102, 104, 106, 108, 110, 51, 55, 57, 59, 61, 63, 64, 65, 66, 68, 70, 72, 73, 74, 75, 76, 78, 79, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 96, 98, ul. Joachima Lelewela 56, 58, 60, 76, 78, 82, 84, 86, 88, 90, 92, 94, 96, ul. Karola Buczka /BRUNA, 10, 12, 16, 22, 24, 35, 37, 39, 41, 43, 45, 47, 49, 49A, 6, 6 SKLEP, 8, ul. Leopolda Okulickiego 101, 103, 105, 107, 109, 111, 113, 115, 43, 45, 47, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 69, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97.",
+      "id": "3a514a2b9d519292c5e6692fb745905c"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Bohdana Winiarskiego, Świerczewo, Poznań, województwo wielkopolskie, 61-408, Polska",
+      "lat": 52.3598981,
+      "lon": 16.8838528,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-09T20:30:00",
+      "original_description": "Poznań ul. Adama Grześkiewicza 1, 2, 3, 4, 5, 6, 6a, 7, 8, 8A, ul. Bohdana Winiarskiego 37, 39, 41, 43, 45, 47, 49, 51, 53, 55, 56, ul. Hugona Kołłątaja 27, 29, 31, 33, 35, 37, 39, 41, 41A, 43, 45, 47, 47C, 49, 50, 52, 53, 54, 55, 56, 58, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, ul. Ignacego Krasickiego 100, 102, 104, 106, 108, 110, 51, 55, 57, 59, 61, 63, 64, 65, 66, 68, 70, 72, 73, 74, 75, 76, 78, 79, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 96, 98, ul. Joachima Lelewela 56, 58, 60, 76, 78, 82, 84, 86, 88, 90, 92, 94, 96, ul. Karola Buczka /BRUNA, 10, 12, 16, 22, 24, 35, 37, 39, 41, 43, 45, 47, 49, 49A, 6, 6 SKLEP, 8, ul. Leopolda Okulickiego 101, 103, 105, 107, 109, 111, 113, 115, 43, 45, 47, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 69, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97.",
+      "id": "22b59e0086aa960e367679bedae82ced"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Hugona Kołłątaja, Świerczewo, Poznań, województwo wielkopolskie, 61-421, Polska",
+      "lat": 52.3707531,
+      "lon": 16.8866502,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-09T20:30:00",
+      "original_description": "Poznań ul. Adama Grześkiewicza 1, 2, 3, 4, 5, 6, 6a, 7, 8, 8A, ul. Bohdana Winiarskiego 37, 39, 41, 43, 45, 47, 49, 51, 53, 55, 56, ul. Hugona Kołłątaja 27, 29, 31, 33, 35, 37, 39, 41, 41A, 43, 45, 47, 47C, 49, 50, 52, 53, 54, 55, 56, 58, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, ul. Ignacego Krasickiego 100, 102, 104, 106, 108, 110, 51, 55, 57, 59, 61, 63, 64, 65, 66, 68, 70, 72, 73, 74, 75, 76, 78, 79, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 96, 98, ul. Joachima Lelewela 56, 58, 60, 76, 78, 82, 84, 86, 88, 90, 92, 94, 96, ul. Karola Buczka /BRUNA, 10, 12, 16, 22, 24, 35, 37, 39, 41, 43, 45, 47, 49, 49A, 6, 6 SKLEP, 8, ul. Leopolda Okulickiego 101, 103, 105, 107, 109, 111, 113, 115, 43, 45, 47, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 69, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97.",
+      "id": "bb195986e577bd982039ebf3d8f0a726"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Ignacego Krasickiego, Świerczewo, Poznań, województwo wielkopolskie, 61-412, Polska",
+      "lat": 52.3645236,
+      "lon": 16.8818087,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-09T20:30:00",
+      "original_description": "Poznań ul. Adama Grześkiewicza 1, 2, 3, 4, 5, 6, 6a, 7, 8, 8A, ul. Bohdana Winiarskiego 37, 39, 41, 43, 45, 47, 49, 51, 53, 55, 56, ul. Hugona Kołłątaja 27, 29, 31, 33, 35, 37, 39, 41, 41A, 43, 45, 47, 47C, 49, 50, 52, 53, 54, 55, 56, 58, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, ul. Ignacego Krasickiego 100, 102, 104, 106, 108, 110, 51, 55, 57, 59, 61, 63, 64, 65, 66, 68, 70, 72, 73, 74, 75, 76, 78, 79, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 96, 98, ul. Joachima Lelewela 56, 58, 60, 76, 78, 82, 84, 86, 88, 90, 92, 94, 96, ul. Karola Buczka /BRUNA, 10, 12, 16, 22, 24, 35, 37, 39, 41, 43, 45, 47, 49, 49A, 6, 6 SKLEP, 8, ul. Leopolda Okulickiego 101, 103, 105, 107, 109, 111, 113, 115, 43, 45, 47, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 69, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97.",
+      "id": "5cd91e20cd655efe172df80bba5adafa"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Joachima Lelewela, Świerczewo, Poznań, województwo wielkopolskie, 61-409, Polska",
+      "lat": 52.3623992,
+      "lon": 16.8816517,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-09T20:30:00",
+      "original_description": "Poznań ul. Adama Grześkiewicza 1, 2, 3, 4, 5, 6, 6a, 7, 8, 8A, ul. Bohdana Winiarskiego 37, 39, 41, 43, 45, 47, 49, 51, 53, 55, 56, ul. Hugona Kołłątaja 27, 29, 31, 33, 35, 37, 39, 41, 41A, 43, 45, 47, 47C, 49, 50, 52, 53, 54, 55, 56, 58, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, ul. Ignacego Krasickiego 100, 102, 104, 106, 108, 110, 51, 55, 57, 59, 61, 63, 64, 65, 66, 68, 70, 72, 73, 74, 75, 76, 78, 79, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 96, 98, ul. Joachima Lelewela 56, 58, 60, 76, 78, 82, 84, 86, 88, 90, 92, 94, 96, ul. Karola Buczka /BRUNA, 10, 12, 16, 22, 24, 35, 37, 39, 41, 43, 45, 47, 49, 49A, 6, 6 SKLEP, 8, ul. Leopolda Okulickiego 101, 103, 105, 107, 109, 111, 113, 115, 43, 45, 47, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 69, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97.",
+      "id": "e4295c247e3091bf948ce137d7f2511d"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Karola Buczka, Świerczewo, Poznań, województwo wielkopolskie, 61-413, Polska",
+      "lat": 52.3644917,
+      "lon": 16.8838635,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-09T20:30:00",
+      "original_description": "Poznań ul. Adama Grześkiewicza 1, 2, 3, 4, 5, 6, 6a, 7, 8, 8A, ul. Bohdana Winiarskiego 37, 39, 41, 43, 45, 47, 49, 51, 53, 55, 56, ul. Hugona Kołłątaja 27, 29, 31, 33, 35, 37, 39, 41, 41A, 43, 45, 47, 47C, 49, 50, 52, 53, 54, 55, 56, 58, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, ul. Ignacego Krasickiego 100, 102, 104, 106, 108, 110, 51, 55, 57, 59, 61, 63, 64, 65, 66, 68, 70, 72, 73, 74, 75, 76, 78, 79, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 96, 98, ul. Joachima Lelewela 56, 58, 60, 76, 78, 82, 84, 86, 88, 90, 92, 94, 96, ul. Karola Buczka /BRUNA, 10, 12, 16, 22, 24, 35, 37, 39, 41, 43, 45, 47, 49, 49A, 6, 6 SKLEP, 8, ul. Leopolda Okulickiego 101, 103, 105, 107, 109, 111, 113, 115, 43, 45, 47, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 69, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97.",
+      "id": "6e1e6cb76ce8d0b927dd9a814adf331e"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Leopolda Okulickiego, Świerczewo, Poznań, województwo wielkopolskie, 61-413, Polska",
+      "lat": 52.3623806,
+      "lon": 16.8837785,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-09T20:30:00",
+      "original_description": "Poznań ul. Adama Grześkiewicza 1, 2, 3, 4, 5, 6, 6a, 7, 8, 8A, ul. Bohdana Winiarskiego 37, 39, 41, 43, 45, 47, 49, 51, 53, 55, 56, ul. Hugona Kołłątaja 27, 29, 31, 33, 35, 37, 39, 41, 41A, 43, 45, 47, 47C, 49, 50, 52, 53, 54, 55, 56, 58, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, ul. Ignacego Krasickiego 100, 102, 104, 106, 108, 110, 51, 55, 57, 59, 61, 63, 64, 65, 66, 68, 70, 72, 73, 74, 75, 76, 78, 79, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 96, 98, ul. Joachima Lelewela 56, 58, 60, 76, 78, 82, 84, 86, 88, 90, 92, 94, 96, ul. Karola Buczka /BRUNA, 10, 12, 16, 22, 24, 35, 37, 39, 41, 43, 45, 47, 49, 49A, 6, 6 SKLEP, 8, ul. Leopolda Okulickiego 101, 103, 105, 107, 109, 111, 113, 115, 43, 45, 47, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 69, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97.",
+      "id": "dbe83f8e2a573a291a35c8f7a81f4df1"
     }
   ]
 }
