@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-10T07:43:53.843460+00:00",
+  "last_update": "2026-12-10T07:53:58.562677+00:00",
   "outages": [
     {
       "type": "planned",
@@ -680,6 +680,16 @@
       "end_time": "2026-12-10T09:00:00",
       "original_description": "Poznań ul. Gromadzka 14A.",
       "id": "ec254bcbe0cb71fa1a4ed9e5371ad185"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Giżycka, Junikowo, Poznań, województwo wielkopolskie, 60-106, Polska",
+      "lat": 52.3826617,
+      "lon": 16.8584802,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-10T11:00:00",
+      "original_description": "Poznań ul. Giżycka 11.",
+      "id": "86849c445d99f157a9e1766b1b2c16a3"
     }
   ]
 }
