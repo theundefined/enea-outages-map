@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-10T10:05:01.507516+00:00",
+  "last_update": "2026-12-10T20:08:06.178344+00:00",
   "outages": [
     {
       "type": "planned",
@@ -750,6 +750,26 @@
       "end_time": "2026-12-10T12:30:00",
       "original_description": "Poznań ul. Giżycka 11.",
       "id": "1542e17de51ab18d3918e168d97fa906"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Starołęcka, Starołęka Mała, Starołęka-Minikowo-Marlewo, Poznań, województwo wielkopolskie, 61-168, Polska",
+      "lat": 52.3777391,
+      "lon": 16.9414808,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-10T20:30:00",
+      "original_description": "Poznań ul. Starołęcka 310, 310C, 311, 312, 312 B, 312A, 313, 315, 317, 319, 321.",
+      "id": "8a3f90a578ecd961057dd6aab671cb73"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Gromadzka, Osiedle Na Murawie, Stare Winogrady, Winogrady, Poznań, województwo wielkopolskie, 60-001, Polska",
+      "lat": 52.4275421,
+      "lon": 16.9374257,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-10T21:00:00",
+      "original_description": "Poznań ul. Gromadzka 14A.",
+      "id": "9e9e232aeb62bd137362c18d5d253675"
     }
   ]
 }
