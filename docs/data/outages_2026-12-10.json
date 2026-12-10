@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-10T07:53:58.562677+00:00",
+  "last_update": "2026-12-10T08:04:03.383144+00:00",
   "outages": [
     {
       "type": "planned",
@@ -470,6 +470,16 @@
       "end_time": "2026-12-17T14:30:00",
       "original_description": "Skórzewo: ul. Szarotkowa od 145 do 175 nieparzyste, 200, 202, ul. Lniana, ul. Sadowa od 24 do 30 parzyste, 38, 40.\nPoznań: ul. Szarotkowa 141B, 143, od 174 do 184 parzyste, 188, ul. Nagietkowa 37, 39, ul. Lotosowa od 21 do 43, ul. Daliowa 43, 46.",
       "id": "61b5183d147ab5c94d147a687fc88ef5"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Starołęka, Starołęka Mała, Starołęka-Minikowo-Marlewo, Poznań, województwo wielkopolskie, 61-357, Polska",
+      "lat": 52.3664351,
+      "lon": 16.9440977,
+      "start_time": "2026-12-17T08:30:00",
+      "end_time": "2026-12-17T14:30:00",
+      "original_description": "Poznań: ul. Starołęka 44, 44A, 44B, 46, 48, 48A.",
+      "id": "7c4be1759b4289214fd558a131fe7944"
     },
     {
       "type": "planned",
