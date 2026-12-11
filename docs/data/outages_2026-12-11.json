@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-11T10:19:47.221506+00:00",
+  "last_update": "2026-12-11T10:29:51.558274+00:00",
   "outages": [
     {
       "type": "planned",
@@ -680,6 +680,16 @@
       "end_time": "2026-12-11T12:30:00",
       "original_description": "Poznań ul. Gromadzka 14A.",
       "id": "9d0c9ee674c4d435348c410f0308e3ff"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Starołęcka, Starołęka Mała, Starołęka-Minikowo-Marlewo, Poznań, województwo wielkopolskie, 61-168, Polska",
+      "lat": 52.3777391,
+      "lon": 16.9414808,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-11T13:00:00",
+      "original_description": "Poznań ul. Starołęcka 310, 310C, 311, 312, 312 B, 312A, 313, 315, 317, 319, 321.",
+      "id": "00bacc9878032626bb336541294a1e2e"
     }
   ]
 }
