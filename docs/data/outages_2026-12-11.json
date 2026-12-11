@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-11T01:40:52.746419+00:00",
+  "last_update": "2026-12-11T10:09:42.822156+00:00",
   "outages": [
     {
       "type": "planned",
@@ -313,6 +313,36 @@
     },
     {
       "type": "planned",
+      "geocoded_address": "Siewierska, Krzesinki, Szczepankowo-Spławie-Krzesinki, Poznań, województwo wielkopolskie, 61-324, Polska",
+      "lat": 52.339267,
+      "lon": 17.0058274,
+      "start_time": "2026-12-17T08:30:00",
+      "end_time": "2026-12-17T11:30:00",
+      "original_description": "Poznań: ul. Świątniczki 14, 15, 15A, 16, 16A, 18, 18A-D, 20, ul. Siewierska, ul. Tarnowska 10A, 10B, od 12 do 20 parzyste.",
+      "id": "5dcf4688bf5d41a3b06086516b524325"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Tarnowska, Krzesinki, Szczepankowo-Spławie-Krzesinki, Poznań, województwo wielkopolskie, 61-323, Polska",
+      "lat": 52.3398714,
+      "lon": 17.0032928,
+      "start_time": "2026-12-17T08:30:00",
+      "end_time": "2026-12-17T11:30:00",
+      "original_description": "Poznań: ul. Świątniczki 14, 15, 15A, 16, 16A, 18, 18A-D, 20, ul. Siewierska, ul. Tarnowska 10A, 10B, od 12 do 20 parzyste.",
+      "id": "19602d33452e0299d4dfc795bd7dab40"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Świątniczki, Krzesinki, Szczepankowo-Spławie-Krzesinki, Poznań, województwo wielkopolskie, 61-324, Polska",
+      "lat": 52.3391515,
+      "lon": 17.0094985,
+      "start_time": "2026-12-17T08:30:00",
+      "end_time": "2026-12-17T11:30:00",
+      "original_description": "Poznań: ul. Świątniczki 14, 15, 15A, 16, 16A, 18, 18A-D, 20, ul. Siewierska, ul. Tarnowska 10A, 10B, od 12 do 20 parzyste.",
+      "id": "b8e1b39b00b7bead67b3f30b6ce8d550"
+    },
+    {
+      "type": "planned",
       "geocoded_address": "Boranta, Naramowice, Poznań, województwo wielkopolskie, 61-607, Polska",
       "lat": 52.4565662,
       "lon": 16.9494982,
@@ -610,6 +640,36 @@
       "end_time": "2026-12-11T03:00:00",
       "original_description": "Poznań ul. Piaśnicka.",
       "id": "c194f5da69f7293606acf011a410a895"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Piaśnicka, Osiedle Lecha, Chartowo, Poznań, województwo wielkopolskie, 61-299, Polska",
+      "lat": 52.3913994,
+      "lon": 16.9750715,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-11T08:00:00",
+      "original_description": "Poznań ul. Piaśnicka.",
+      "id": "53f9d2a927beaaae82d7366dd6c58139"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Starołęcka, Starołęka Mała, Starołęka-Minikowo-Marlewo, Poznań, województwo wielkopolskie, 61-168, Polska",
+      "lat": 52.3777391,
+      "lon": 16.9414808,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-11T11:30:00",
+      "original_description": "Poznań ul. Starołęcka 310, 310C, 311, 312, 312 B, 312A, 313, 315, 317, 319, 321.",
+      "id": "88fac67a76a2eb5b49cd620c9c59389d"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Gromadzka, Osiedle Na Murawie, Stare Winogrady, Winogrady, Poznań, województwo wielkopolskie, 60-001, Polska",
+      "lat": 52.4275421,
+      "lon": 16.9374257,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-11T12:30:00",
+      "original_description": "Poznań ul. Gromadzka 14A.",
+      "id": "9d0c9ee674c4d435348c410f0308e3ff"
     }
   ]
 }
