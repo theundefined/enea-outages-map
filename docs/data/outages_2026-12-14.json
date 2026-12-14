@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-14T04:44:28.462110+00:00",
+  "last_update": "2026-12-14T10:49:37.703307+00:00",
   "outages": [
     {
       "type": "planned",
@@ -600,6 +600,46 @@
       "end_time": "2026-12-14T07:00:00",
       "original_description": "Poznań ul. Gromadzka 14A.",
       "id": "42c315cef2985e471e7ce2b0e9bb1772"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Starołęcka, Starołęka Mała, Starołęka-Minikowo-Marlewo, Poznań, województwo wielkopolskie, 61-168, Polska",
+      "lat": 52.3777391,
+      "lon": 16.9414808,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-14T08:00:00",
+      "original_description": "Poznań ul. Starołęcka 310, 310C, 311, 312, 312 B, 312A, 313, 315, 317, 319, 321.",
+      "id": "f836ad9ca6bafd35d1bfd035f41fe78d"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Piaśnicka, Osiedle Lecha, Chartowo, Poznań, województwo wielkopolskie, 61-299, Polska",
+      "lat": 52.3913994,
+      "lon": 16.9750715,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-14T09:00:00",
+      "original_description": "Poznań ul. Piaśnicka.",
+      "id": "d1bcabdef247b98af6e9ce5223ff517e"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Gromadzka, Osiedle Na Murawie, Stare Winogrady, Winogrady, Poznań, województwo wielkopolskie, 60-001, Polska",
+      "lat": 52.4275421,
+      "lon": 16.9374257,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-14T12:00:00",
+      "original_description": "Poznań ul. Gromadzka 14A.",
+      "id": "b82e14c343dcb369f46a441267421835"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Masztowa, Starołęka Wielka, Starołęka-Minikowo-Marlewo, Poznań, województwo wielkopolskie, 61-345, Polska",
+      "lat": 52.354373,
+      "lon": 16.9267734,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-14T12:00:00",
+      "original_description": "Poznań ul. Masztowa 13.",
+      "id": "1623fdbfbd33dce26b12187ebbdff238"
     }
   ]
 }
