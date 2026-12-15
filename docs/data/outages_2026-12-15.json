@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-15T11:33:30.340596+00:00",
+  "last_update": "2026-12-15T11:43:34.961232+00:00",
   "outages": [
     {
       "type": "planned",
@@ -590,6 +590,76 @@
       "end_time": "2026-12-15T14:00:00",
       "original_description": "Poznań ul. Gromadzka 14A.",
       "id": "3e0829db00fac688b7709f1b816e8103"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Altanowa, Kiekrz, Poznań, województwo wielkopolskie, 60-480, Polska",
+      "lat": 52.481406,
+      "lon": 16.7771664,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-15T15:00:00",
+      "original_description": "Kiekrz ul. Altanowa 1, 5, 9, ul. Jutrzenka 24, ul. Krótka 1, 2, 3-dz.862, 4, 6, ul. Poznańska /Chojnicka, 3, 6, 6 A, 7, DZ.353, ul. Wczasowa 1, 10, 2A, 4, 5, 6, 7, 8, 9, dz.879-l.2, ul. Willowa / WILLOWA, 10, Poznań ul. Altanowa 10, 12, 14, 18, 2, 3, 4, 6, 7, 8, ul. Chojnicka /KIERSKA, 100, 100A, 102, 106, 106A, 108, 67, 69, 73, 75, 77, 79, 98, ul. Nad Jeziorem 100, 101, 103, 105, 120, 122, 124, 126, 128, 130, 132, 134, 136, 138, 140, 55, 58, 67, 71, 73, 75, 76, 96, 97, ul. Podjazdowa 14, 16, 18, 4, 6, ul. Rekreacyjna 10, 12, 14, 16, 18, 20, 4, 6, 8, ul. Turystyczna 1, 10, 3, 4, 4A, 5, 6, 7, 8, 9, ul. Willowa 1, 11, 13, 15, 15A, 3, 7, 9.",
+      "id": "1ce3e3b94ae817947bb24bb8ebd9aeea"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Chojnicka, Kiekrz, Poznań, województwo wielkopolskie, 60-480, Polska",
+      "lat": 52.4751085,
+      "lon": 16.7897565,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-15T15:00:00",
+      "original_description": "Kiekrz ul. Altanowa 1, 5, 9, ul. Jutrzenka 24, ul. Krótka 1, 2, 3-dz.862, 4, 6, ul. Poznańska /Chojnicka, 3, 6, 6 A, 7, DZ.353, ul. Wczasowa 1, 10, 2A, 4, 5, 6, 7, 8, 9, dz.879-l.2, ul. Willowa / WILLOWA, 10, Poznań ul. Altanowa 10, 12, 14, 18, 2, 3, 4, 6, 7, 8, ul. Chojnicka /KIERSKA, 100, 100A, 102, 106, 106A, 108, 67, 69, 73, 75, 77, 79, 98, ul. Nad Jeziorem 100, 101, 103, 105, 120, 122, 124, 126, 128, 130, 132, 134, 136, 138, 140, 55, 58, 67, 71, 73, 75, 76, 96, 97, ul. Podjazdowa 14, 16, 18, 4, 6, ul. Rekreacyjna 10, 12, 14, 16, 18, 20, 4, 6, 8, ul. Turystyczna 1, 10, 3, 4, 4A, 5, 6, 7, 8, 9, ul. Willowa 1, 11, 13, 15, 15A, 3, 7, 9.",
+      "id": "bdd677b81840bf7d89415577c19f61da"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Nad Jeziorem, Krzyżowniki, Krzyżowniki-Smochowice, Poznań, województwo wielkopolskie, 60-458, Polska",
+      "lat": 52.4417301,
+      "lon": 16.8041042,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-15T15:00:00",
+      "original_description": "Kiekrz ul. Altanowa 1, 5, 9, ul. Jutrzenka 24, ul. Krótka 1, 2, 3-dz.862, 4, 6, ul. Poznańska /Chojnicka, 3, 6, 6 A, 7, DZ.353, ul. Wczasowa 1, 10, 2A, 4, 5, 6, 7, 8, 9, dz.879-l.2, ul. Willowa / WILLOWA, 10, Poznań ul. Altanowa 10, 12, 14, 18, 2, 3, 4, 6, 7, 8, ul. Chojnicka /KIERSKA, 100, 100A, 102, 106, 106A, 108, 67, 69, 73, 75, 77, 79, 98, ul. Nad Jeziorem 100, 101, 103, 105, 120, 122, 124, 126, 128, 130, 132, 134, 136, 138, 140, 55, 58, 67, 71, 73, 75, 76, 96, 97, ul. Podjazdowa 14, 16, 18, 4, 6, ul. Rekreacyjna 10, 12, 14, 16, 18, 20, 4, 6, 8, ul. Turystyczna 1, 10, 3, 4, 4A, 5, 6, 7, 8, 9, ul. Willowa 1, 11, 13, 15, 15A, 3, 7, 9.",
+      "id": "5f55c2b16baecd884f61d1808d5d4e3e"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Podjazdowa, Kiekrz, Poznań, województwo wielkopolskie, 60-480, Polska",
+      "lat": 52.478354,
+      "lon": 16.7713146,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-15T15:00:00",
+      "original_description": "Kiekrz ul. Altanowa 1, 5, 9, ul. Jutrzenka 24, ul. Krótka 1, 2, 3-dz.862, 4, 6, ul. Poznańska /Chojnicka, 3, 6, 6 A, 7, DZ.353, ul. Wczasowa 1, 10, 2A, 4, 5, 6, 7, 8, 9, dz.879-l.2, ul. Willowa / WILLOWA, 10, Poznań ul. Altanowa 10, 12, 14, 18, 2, 3, 4, 6, 7, 8, ul. Chojnicka /KIERSKA, 100, 100A, 102, 106, 106A, 108, 67, 69, 73, 75, 77, 79, 98, ul. Nad Jeziorem 100, 101, 103, 105, 120, 122, 124, 126, 128, 130, 132, 134, 136, 138, 140, 55, 58, 67, 71, 73, 75, 76, 96, 97, ul. Podjazdowa 14, 16, 18, 4, 6, ul. Rekreacyjna 10, 12, 14, 16, 18, 20, 4, 6, 8, ul. Turystyczna 1, 10, 3, 4, 4A, 5, 6, 7, 8, 9, ul. Willowa 1, 11, 13, 15, 15A, 3, 7, 9.",
+      "id": "b8329523c561f3ed2a204f42f86abb40"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Rekreacyjna, Kiekrz, Poznań, województwo wielkopolskie, 60-480, Polska",
+      "lat": 52.4657294,
+      "lon": 16.797641,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-15T15:00:00",
+      "original_description": "Kiekrz ul. Altanowa 1, 5, 9, ul. Jutrzenka 24, ul. Krótka 1, 2, 3-dz.862, 4, 6, ul. Poznańska /Chojnicka, 3, 6, 6 A, 7, DZ.353, ul. Wczasowa 1, 10, 2A, 4, 5, 6, 7, 8, 9, dz.879-l.2, ul. Willowa / WILLOWA, 10, Poznań ul. Altanowa 10, 12, 14, 18, 2, 3, 4, 6, 7, 8, ul. Chojnicka /KIERSKA, 100, 100A, 102, 106, 106A, 108, 67, 69, 73, 75, 77, 79, 98, ul. Nad Jeziorem 100, 101, 103, 105, 120, 122, 124, 126, 128, 130, 132, 134, 136, 138, 140, 55, 58, 67, 71, 73, 75, 76, 96, 97, ul. Podjazdowa 14, 16, 18, 4, 6, ul. Rekreacyjna 10, 12, 14, 16, 18, 20, 4, 6, 8, ul. Turystyczna 1, 10, 3, 4, 4A, 5, 6, 7, 8, 9, ul. Willowa 1, 11, 13, 15, 15A, 3, 7, 9.",
+      "id": "5966a6de55d50ace31226ea100100ebb"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Turystyczna, Kiekrz, Poznań, województwo wielkopolskie, 60-480, Polska",
+      "lat": 52.4803791,
+      "lon": 16.7785209,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-15T15:00:00",
+      "original_description": "Kiekrz ul. Altanowa 1, 5, 9, ul. Jutrzenka 24, ul. Krótka 1, 2, 3-dz.862, 4, 6, ul. Poznańska /Chojnicka, 3, 6, 6 A, 7, DZ.353, ul. Wczasowa 1, 10, 2A, 4, 5, 6, 7, 8, 9, dz.879-l.2, ul. Willowa / WILLOWA, 10, Poznań ul. Altanowa 10, 12, 14, 18, 2, 3, 4, 6, 7, 8, ul. Chojnicka /KIERSKA, 100, 100A, 102, 106, 106A, 108, 67, 69, 73, 75, 77, 79, 98, ul. Nad Jeziorem 100, 101, 103, 105, 120, 122, 124, 126, 128, 130, 132, 134, 136, 138, 140, 55, 58, 67, 71, 73, 75, 76, 96, 97, ul. Podjazdowa 14, 16, 18, 4, 6, ul. Rekreacyjna 10, 12, 14, 16, 18, 20, 4, 6, 8, ul. Turystyczna 1, 10, 3, 4, 4A, 5, 6, 7, 8, 9, ul. Willowa 1, 11, 13, 15, 15A, 3, 7, 9.",
+      "id": "d210935b224da50441d94e207415be7c"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Willowa, Kiekrz, Poznań, województwo wielkopolskie, 60-480, Polska",
+      "lat": 52.4798984,
+      "lon": 16.7758869,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-15T15:00:00",
+      "original_description": "Kiekrz ul. Altanowa 1, 5, 9, ul. Jutrzenka 24, ul. Krótka 1, 2, 3-dz.862, 4, 6, ul. Poznańska /Chojnicka, 3, 6, 6 A, 7, DZ.353, ul. Wczasowa 1, 10, 2A, 4, 5, 6, 7, 8, 9, dz.879-l.2, ul. Willowa / WILLOWA, 10, Poznań ul. Altanowa 10, 12, 14, 18, 2, 3, 4, 6, 7, 8, ul. Chojnicka /KIERSKA, 100, 100A, 102, 106, 106A, 108, 67, 69, 73, 75, 77, 79, 98, ul. Nad Jeziorem 100, 101, 103, 105, 120, 122, 124, 126, 128, 130, 132, 134, 136, 138, 140, 55, 58, 67, 71, 73, 75, 76, 96, 97, ul. Podjazdowa 14, 16, 18, 4, 6, ul. Rekreacyjna 10, 12, 14, 16, 18, 20, 4, 6, 8, ul. Turystyczna 1, 10, 3, 4, 4A, 5, 6, 7, 8, 9, ul. Willowa 1, 11, 13, 15, 15A, 3, 7, 9.",
+      "id": "327644ce9d9c475bce2cf29aea41a6f2"
     }
   ]
 }
