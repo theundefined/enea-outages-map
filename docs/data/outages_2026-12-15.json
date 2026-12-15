@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-15T12:54:09.305056+00:00",
+  "last_update": "2026-12-15T13:04:15.426260+00:00",
   "outages": [
     {
       "type": "planned",
@@ -663,6 +663,56 @@
     },
     {
       "type": "unplanned",
+      "geocoded_address": "Gromadzka, Osiedle Na Murawie, Stare Winogrady, Winogrady, Poznań, województwo wielkopolskie, 60-001, Polska",
+      "lat": 52.4275421,
+      "lon": 16.9374257,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-15T15:30:00",
+      "original_description": "Poznań ul. Gromadzka 14A.",
+      "id": "7fe0ce0abd9c9a0ea0b9fa31b0c80568"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Masztowa, Starołęka Wielka, Starołęka-Minikowo-Marlewo, Poznań, województwo wielkopolskie, 61-345, Polska",
+      "lat": 52.354373,
+      "lon": 16.9267734,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-15T15:30:00",
+      "original_description": "Poznań ul. Masztowa 13.",
+      "id": "035a08dd7115699c38daeaebcfb4d7be"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Józefa Łukaszewicza, Łazarz, Poznań, województwo wielkopolskie, 60-001, Polska",
+      "lat": 52.3917149,
+      "lon": 16.9027271,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-15T16:00:00",
+      "original_description": "Poznań ul. Józefa Łukaszewicza 19, 21, 23, 25, 26A, 27, 28, 28 A, 28A, 29, 29 A, 29 C, 29A, 29B, 29C, 30, 31, 31 A, 31A, 32, 32  A, 32 A, 32A, 33, 33A, 35, 35 A, 35 B, 35 C/5, 35A, 35B, 35B/13, 35C, 37 b, 37A, 37B, 37C, 39, ul. Kolejowa 10, 11, 12, 13, 13/M.1BN, 13a, 13M, 14, 31, 32, 32A, 33, 34, 34 A, 34A, 37, 38, 38-KL.SC, 39, 40, 44, 45-lok.12, 6, 6 A, 6A, 7, 7A, 8, 9, ul. Marcelego Mottego 1, 6, ul. Stanisława Karwowskiego 10, 12, 14, 16, 18, 20, 22, 24, 29, 8.",
+      "id": "9af41786784ae28b61ce8c2af2039823"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Kolejowa, Łazarz, Poznań, województwo wielkopolskie, 60-001, Polska",
+      "lat": 52.3909117,
+      "lon": 16.9047016,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-15T16:00:00",
+      "original_description": "Poznań ul. Józefa Łukaszewicza 19, 21, 23, 25, 26A, 27, 28, 28 A, 28A, 29, 29 A, 29 C, 29A, 29B, 29C, 30, 31, 31 A, 31A, 32, 32  A, 32 A, 32A, 33, 33A, 35, 35 A, 35 B, 35 C/5, 35A, 35B, 35B/13, 35C, 37 b, 37A, 37B, 37C, 39, ul. Kolejowa 10, 11, 12, 13, 13/M.1BN, 13a, 13M, 14, 31, 32, 32A, 33, 34, 34 A, 34A, 37, 38, 38-KL.SC, 39, 40, 44, 45-lok.12, 6, 6 A, 6A, 7, 7A, 8, 9, ul. Marcelego Mottego 1, 6, ul. Stanisława Karwowskiego 10, 12, 14, 16, 18, 20, 22, 24, 29, 8.",
+      "id": "36296a25a6cf8d7c02ec2621c57d80bd"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Marcelego Mottego, Łazarz, Poznań, województwo wielkopolskie, 60-726, Polska",
+      "lat": 52.3938799,
+      "lon": 16.9044287,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-15T16:00:00",
+      "original_description": "Poznań ul. Józefa Łukaszewicza 19, 21, 23, 25, 26A, 27, 28, 28 A, 28A, 29, 29 A, 29 C, 29A, 29B, 29C, 30, 31, 31 A, 31A, 32, 32  A, 32 A, 32A, 33, 33A, 35, 35 A, 35 B, 35 C/5, 35A, 35B, 35B/13, 35C, 37 b, 37A, 37B, 37C, 39, ul. Kolejowa 10, 11, 12, 13, 13/M.1BN, 13a, 13M, 14, 31, 32, 32A, 33, 34, 34 A, 34A, 37, 38, 38-KL.SC, 39, 40, 44, 45-lok.12, 6, 6 A, 6A, 7, 7A, 8, 9, ul. Marcelego Mottego 1, 6, ul. Stanisława Karwowskiego 10, 12, 14, 16, 18, 20, 22, 24, 29, 8.",
+      "id": "e1d7b34a0978dfe505088d47f4313365"
+    },
+    {
+      "type": "unplanned",
       "geocoded_address": "Nad Jeziorem, Krzyżowniki, Krzyżowniki-Smochowice, Poznań, województwo wielkopolskie, 60-458, Polska",
       "lat": 52.4417301,
       "lon": 16.8041042,
@@ -680,6 +730,16 @@
       "end_time": "2026-12-15T16:00:00",
       "original_description": "Poznań ul. Nad Jeziorem 100, 101, 120, 122, 124, 126, 128, 130, 132, 134, 136, 138, 140, 55, 58, 67, 71, 73, 75, 76, 96, 97, ul. Rekreacyjna 10, 12, 14, 16, 18, 20, 4, 6, 8.",
       "id": "8180b6f75ddaaeb06859a752e7c73818"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Stanisława Karwowskiego, Łazarz, Poznań, województwo wielkopolskie, 60-726, Polska",
+      "lat": 52.3929784,
+      "lon": 16.9042037,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-15T16:00:00",
+      "original_description": "Poznań ul. Józefa Łukaszewicza 19, 21, 23, 25, 26A, 27, 28, 28 A, 28A, 29, 29 A, 29 C, 29A, 29B, 29C, 30, 31, 31 A, 31A, 32, 32  A, 32 A, 32A, 33, 33A, 35, 35 A, 35 B, 35 C/5, 35A, 35B, 35B/13, 35C, 37 b, 37A, 37B, 37C, 39, ul. Kolejowa 10, 11, 12, 13, 13/M.1BN, 13a, 13M, 14, 31, 32, 32A, 33, 34, 34 A, 34A, 37, 38, 38-KL.SC, 39, 40, 44, 45-lok.12, 6, 6 A, 6A, 7, 7A, 8, 9, ul. Marcelego Mottego 1, 6, ul. Stanisława Karwowskiego 10, 12, 14, 16, 18, 20, 22, 24, 29, 8.",
+      "id": "4f5645742c6caf2596f8422e4c00fa8a"
     }
   ]
 }
