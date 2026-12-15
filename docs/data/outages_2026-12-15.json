@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-15T12:23:54.868433+00:00",
+  "last_update": "2026-12-15T12:33:59.366139+00:00",
   "outages": [
     {
       "type": "planned",
@@ -660,6 +660,26 @@
       "end_time": "2026-12-15T15:00:00",
       "original_description": "Kiekrz ul. Altanowa 1, 5, 9, ul. Jutrzenka 24, ul. Krótka 1, 2, 3-dz.862, 4, 6, ul. Poznańska /Chojnicka, 3, 6, 6 A, 7, DZ.353, ul. Wczasowa 1, 10, 2A, 4, 5, 6, 7, 8, 9, dz.879-l.2, ul. Willowa / WILLOWA, 10, Poznań ul. Altanowa 10, 12, 14, 18, 2, 3, 4, 6, 7, 8, ul. Chojnicka /KIERSKA, 100, 100A, 102, 106, 106A, 108, 67, 69, 73, 75, 77, 79, 98, ul. Nad Jeziorem 100, 101, 103, 105, 120, 122, 124, 126, 128, 130, 132, 134, 136, 138, 140, 55, 58, 67, 71, 73, 75, 76, 96, 97, ul. Podjazdowa 14, 16, 18, 4, 6, ul. Rekreacyjna 10, 12, 14, 16, 18, 20, 4, 6, 8, ul. Turystyczna 1, 10, 3, 4, 4A, 5, 6, 7, 8, 9, ul. Willowa 1, 11, 13, 15, 15A, 3, 7, 9.",
       "id": "327644ce9d9c475bce2cf29aea41a6f2"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Nad Jeziorem, Krzyżowniki, Krzyżowniki-Smochowice, Poznań, województwo wielkopolskie, 60-458, Polska",
+      "lat": 52.4417301,
+      "lon": 16.8041042,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-15T16:00:00",
+      "original_description": "Poznań ul. Nad Jeziorem 100, 101, 120, 122, 124, 126, 128, 130, 132, 134, 136, 138, 140, 55, 58, 67, 71, 73, 75, 76, 96, 97, ul. Rekreacyjna 10, 12, 14, 16, 18, 20, 4, 6, 8.",
+      "id": "364c2e6bd0c1f64badf6487287c6899a"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Rekreacyjna, Kiekrz, Poznań, województwo wielkopolskie, 60-480, Polska",
+      "lat": 52.4657294,
+      "lon": 16.797641,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-15T16:00:00",
+      "original_description": "Poznań ul. Nad Jeziorem 100, 101, 120, 122, 124, 126, 128, 130, 132, 134, 136, 138, 140, 55, 58, 67, 71, 73, 75, 76, 96, 97, ul. Rekreacyjna 10, 12, 14, 16, 18, 20, 4, 6, 8.",
+      "id": "8180b6f75ddaaeb06859a752e7c73818"
     }
   ]
 }
