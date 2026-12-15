@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-15T08:21:58.723973+00:00",
+  "last_update": "2026-12-15T08:32:03.354278+00:00",
   "outages": [
     {
       "type": "planned",
@@ -540,6 +540,26 @@
       "end_time": "2026-12-15T09:30:00",
       "original_description": "Poznań ul. Masztowa 13.",
       "id": "20a87093cd768672ba5fa3947e72484b"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Gromadzka, Osiedle Na Murawie, Stare Winogrady, Winogrady, Poznań, województwo wielkopolskie, 60-001, Polska",
+      "lat": 52.4275421,
+      "lon": 16.9374257,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-15T11:00:00",
+      "original_description": "Poznań ul. Gromadzka 14A.",
+      "id": "fa96a9ea0087e1fdc0413e1e3c57328a"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Masztowa, Starołęka Wielka, Starołęka-Minikowo-Marlewo, Poznań, województwo wielkopolskie, 61-345, Polska",
+      "lat": 52.354373,
+      "lon": 16.9267734,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-15T11:00:00",
+      "original_description": "Poznań ul. Masztowa 13.",
+      "id": "fada7d267c6238b5fbd86693cc1f2195"
     }
   ]
 }
