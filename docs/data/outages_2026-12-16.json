@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-16T16:26:19.695910+00:00",
+  "last_update": "2026-12-16T16:36:24.535419+00:00",
   "outages": [
     {
       "type": "planned",
@@ -560,6 +560,16 @@
       "end_time": "2026-12-16T17:30:00",
       "original_description": "Poznań ul. Masztowa 13.",
       "id": "6b41605eff8636a74c99bff8eb3f90ba"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Masztowa, Starołęka Wielka, Starołęka-Minikowo-Marlewo, Poznań, województwo wielkopolskie, 61-345, Polska",
+      "lat": 52.354373,
+      "lon": 16.9267734,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-16T19:00:00",
+      "original_description": "Poznań ul. Masztowa 13.",
+      "id": "50b66f5059d9544306068e9df911c44b"
     }
   ]
 }
