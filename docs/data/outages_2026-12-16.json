@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-16T19:17:40.139701+00:00",
+  "last_update": "2026-12-16T19:27:45.594438+00:00",
   "outages": [
     {
       "type": "planned",
@@ -583,6 +583,16 @@
     },
     {
       "type": "unplanned",
+      "geocoded_address": "Gromadzka, Osiedle Na Murawie, Stare Winogrady, Winogrady, Poznań, województwo wielkopolskie, 60-001, Polska",
+      "lat": 52.4275421,
+      "lon": 16.9374257,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-16T20:30:00",
+      "original_description": "Poznań ul. Gromadzka 14A.",
+      "id": "82a63d53827017645ba908e450eff99e"
+    },
+    {
+      "type": "unplanned",
       "geocoded_address": "Huby Moraskie, Morasko, Morasko-Radojewo, Poznań, województwo wielkopolskie, 61-680, Polska",
       "lat": 52.4795026,
       "lon": 16.9188663,
@@ -600,6 +610,36 @@
       "end_time": "2026-12-16T20:30:00",
       "original_description": "Poznań ul. Huby Moraskie 25, 31, ul. Rumiankowa 134, DZ.295/5.",
       "id": "b580551ffd7c071191da8f5c30384fac"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Huby Moraskie, Morasko, Morasko-Radojewo, Poznań, województwo wielkopolskie, 61-680, Polska",
+      "lat": 52.4795026,
+      "lon": 16.9188663,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-16T22:00:00",
+      "original_description": "Poznań ul. Huby Moraskie 25, 31, ul. Rumiankowa 134, DZ.295/5.",
+      "id": "774b9c9550e0e8107b7e4e35b1f7a3f4"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Masztowa, Starołęka Wielka, Starołęka-Minikowo-Marlewo, Poznań, województwo wielkopolskie, 61-345, Polska",
+      "lat": 52.354373,
+      "lon": 16.9267734,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-16T22:00:00",
+      "original_description": "Poznań ul. Masztowa 13.",
+      "id": "a323b13396bee5a6b6de9f2d0cd65e12"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Rumiankowa, Umultowo, Poznań, województwo wielkopolskie, 61-601, Polska",
+      "lat": 52.4758672,
+      "lon": 16.9442574,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-16T22:00:00",
+      "original_description": "Poznań ul. Huby Moraskie 25, 31, ul. Rumiankowa 134, DZ.295/5.",
+      "id": "773299326724c6885d9b5ae0da5fe4a4"
     }
   ]
 }
