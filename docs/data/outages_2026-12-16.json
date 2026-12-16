@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-16T20:28:13.560829+00:00",
+  "last_update": "2026-12-16T22:29:14.593387+00:00",
   "outages": [
     {
       "type": "planned",
@@ -640,6 +640,26 @@
       "end_time": "2026-12-16T22:00:00",
       "original_description": "Poznań ul. Huby Moraskie 25, 31, ul. Rumiankowa 134, DZ.295/5.",
       "id": "773299326724c6885d9b5ae0da5fe4a4"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Gromadzka, Osiedle Na Murawie, Stare Winogrady, Winogrady, Poznań, województwo wielkopolskie, 60-001, Polska",
+      "lat": 52.4275421,
+      "lon": 16.9374257,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-17T01:00:00",
+      "original_description": "Poznań ul. Gromadzka 14A.",
+      "id": "c5c5eb19c977ff6e17b5add0caccd469"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Masztowa, Starołęka Wielka, Starołęka-Minikowo-Marlewo, Poznań, województwo wielkopolskie, 61-345, Polska",
+      "lat": 52.354373,
+      "lon": 16.9267734,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-17T01:00:00",
+      "original_description": "Poznań ul. Masztowa 13.",
+      "id": "9ffb6d438f06ce217744ff522e6cf25f"
     }
   ]
 }
