@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-16T17:16:44.733735+00:00",
+  "last_update": "2026-12-16T17:26:50.357413+00:00",
   "outages": [
     {
       "type": "planned",
@@ -570,6 +570,26 @@
       "end_time": "2026-12-16T19:00:00",
       "original_description": "Poznań ul. Masztowa 13.",
       "id": "50b66f5059d9544306068e9df911c44b"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Huby Moraskie, Morasko, Morasko-Radojewo, Poznań, województwo wielkopolskie, 61-680, Polska",
+      "lat": 52.4795026,
+      "lon": 16.9188663,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-16T20:30:00",
+      "original_description": "Poznań ul. Huby Moraskie 25, 31, ul. Rumiankowa 134, DZ.295/5.",
+      "id": "dd1ec27fdc78775248804ac8d929e3e3"
+    },
+    {
+      "type": "unplanned",
+      "geocoded_address": "Rumiankowa, Umultowo, Poznań, województwo wielkopolskie, 61-601, Polska",
+      "lat": 52.4758672,
+      "lon": 16.9442574,
+      "start_time": "Brak danych",
+      "end_time": "2026-12-16T20:30:00",
+      "original_description": "Poznań ul. Huby Moraskie 25, 31, ul. Rumiankowa 134, DZ.295/5.",
+      "id": "b580551ffd7c071191da8f5c30384fac"
     }
   ]
 }
