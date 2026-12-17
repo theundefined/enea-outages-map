@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-17T07:03:13.635887+00:00",
+  "last_update": "2026-12-17T07:13:17.879194+00:00",
   "outages": [
     {
       "type": "planned",
@@ -330,6 +330,16 @@
       "end_time": "2027-01-11T14:30:00",
       "original_description": "Poznań: ul. Dusznicka 15, 15A, 17, 20/22, 24, 26, 28, 30.",
       "id": "fbf26cb49d76dddbd74ab78dd067fb85"
+    },
+    {
+      "type": "planned",
+      "geocoded_address": "Cerekwica, gmina Rokietnica, powiat poznański, województwo wielkopolskie, Polska",
+      "lat": 52.5202935,
+      "lon": 16.6916232,
+      "start_time": "2027-01-12T08:00:00",
+      "end_time": "2027-01-12T14:00:00",
+      "original_description": "Poznań: ul. Cerekwica.",
+      "id": "745a80a70cee152ead7900153040e860"
     },
     {
       "type": "unplanned",
