@@ -139,12 +139,11 @@ def get_all_outages(client: EneaOutagesClient, cache: dict) -> list[dict] | None
     """
     Fetches all planned and unplanned outages, geocodes them,
     and returns a list of processed outage dictionaries.
-    Returns None if the source gave no reports at all for the whole region: that means it is
-    unavailable (enea-outages 0.6.1 reads Enea's maintenance page as an empty list), while an
-    empty list means that it works and there is nothing in Poznań.
+    Returns None if there is nothing in Poznań but the source did not fully work, so nothing is
+    really known. An empty list means that it works and there is nothing in Poznań.
     """
     processed_outages: list[dict] = []
-    report_count = 0
+    source_failed = False
 
     for outage_type in [OutageType.PLANNED, OutageType.UNPLANNED]:
         print(f"\n--- Fetching {outage_type.name} outages for region: {REGION} ---")
@@ -152,10 +151,14 @@ def get_all_outages(client: EneaOutagesClient, cache: dict) -> list[dict] | None
             outages = client.get_outages_for_department(department=REGION, outage_type=outage_type)
         except Exception as e:
             print(f"Error fetching {outage_type.name} outages: {e}")
+            source_failed = True
             continue
 
         print(f"Found {len(outages)} {outage_type.name} outage reports.")
-        report_count += len(outages)
+        # The region always has planned outages, so none at all means that the source is unavailable
+        # (enea-outages 0.6.1 reads Enea's maintenance page as an empty list). No unplanned ones is normal.
+        if outage_type == OutageType.PLANNED and not outages:
+            source_failed = True
 
         for outage in outages:
             poznan_segment = extract_poznan_segment(outage.description)
@@ -206,7 +209,10 @@ def get_all_outages(client: EneaOutagesClient, cache: dict) -> list[dict] | None
                 outage_item["id"] = generate_outage_id(outage_item)
                 processed_outages.append(outage_item)
     
-    return processed_outages if report_count else None
+    # Outages marked "withdrawn" (cancelled or resolved) are never shown, so they do not count.
+    if source_failed and all(o.get("withdrawn") for o in processed_outages):
+        return None
+    return processed_outages
 
 
 def main():

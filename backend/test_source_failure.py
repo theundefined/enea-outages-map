@@ -42,6 +42,29 @@ def test_source_failure_does_not_touch_last_update(run_update, response):
     assert run_update(response, response) == before
 
 
+ERROR = TimeoutError("timed out")
+PARTIAL_FAILURES = pytest.mark.parametrize(
+    ("planned", "unplanned"),
+    [(ERROR, [OTHER_TOWN]), ([], [OTHER_TOWN]), ([OTHER_TOWN], ERROR), (ERROR, []), ([], ERROR)],
+    ids=["planned error", "planned maintenance", "unplanned error", "planned error only", "both"],
+)
+
+
+@PARTIAL_FAILURES
+def test_partial_failure_without_poznan_does_not_start_a_new_day(run_update, planned, unplanned):
+    assert run_update(planned, unplanned) is None
+
+
+@PARTIAL_FAILURES
+def test_partial_failure_without_poznan_does_not_touch_last_update(run_update, planned, unplanned):
+    before = run_update([POZNAN], [])
+    assert run_update(planned, unplanned) == before
+
+
+def test_partial_failure_still_saves_outages_in_poznan(run_update):
+    assert len(run_update(ERROR, [POZNAN])["outages"]) == 1
+
+
 def test_unchanged_outages_still_move_last_update(run_update):
     before = run_update([POZNAN], [])
     after = run_update([POZNAN], [])
