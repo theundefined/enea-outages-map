@@ -64,8 +64,10 @@ def test_last_outage_of_the_day_can_be_removed(run_update):
 
 
 def test_resolved_failure_is_removed(run_update):
-    assert len(run_update(unplanned=[make_outage()])) == 1
-    assert run_update(unplanned=[make_outage(resolved=True)]) == []
+    # A working source always lists planned outages somewhere in the region.
+    planned = [make_outage("Luboń ul. Cicha 2")]
+    assert len(run_update(planned=planned, unplanned=[make_outage()])) == 1
+    assert run_update(planned=planned, unplanned=[make_outage(resolved=True)]) == []
 
 
 def test_cancelled_outage_is_never_saved_nor_geocoded(run_update):
