@@ -59,6 +59,34 @@ def generate_outage_id(outage_item: dict) -> str:
     unique_string = f"{outage_item['start_time']}-{outage_item['end_time']}-{outage_item['original_description']}-{outage_item['geocoded_address']}"
     return hashlib.md5(unique_string.encode()).hexdigest()
 
+
+def is_withdrawn(outage: Outage) -> bool:
+    """
+    Tells whether Enea marked the notice as cancelled or the failure as resolved.
+    enea-outages up to 0.6.1 does not have these fields; such notices then count as active.
+    """
+    return bool(getattr(outage, "cancelled", False) or getattr(outage, "resolved", False))
+
+
+def merge_outages(existing: list[dict], fetched: list[dict]) -> list[dict]:
+    """
+    Adds newly fetched outages to the day's list and removes those withdrawn since they were
+    saved (get_all_outages marks them with "withdrawn": True). Outages that merely disappeared
+    from the source are kept.
+    """
+    active = [o for o in fetched if not o.get("withdrawn")]
+    # If the same notice is listed both as withdrawn and as active, the active one wins.
+    withdrawn_ids = {o["id"] for o in fetched if o.get("withdrawn")} - {o["id"] for o in active}
+
+    merged = [o for o in existing if o["id"] not in withdrawn_ids]
+    known_ids = {o["id"] for o in merged}
+    for outage in active:
+        if outage["id"] not in known_ids:
+            merged.append(outage)
+            known_ids.add(outage["id"])
+    return merged
+
+
 UPPER = "A-ZĄĆĘŁŃÓŚŹŻ"
 LOWER = "a-ząćęłńóśźż"
 LOCALITY_NAME = rf"[{UPPER}][{LOWER}{UPPER}\-]*(?: [{UPPER}][{LOWER}{UPPER}\-]*)*"
@@ -163,6 +191,8 @@ def get_all_outages(client: EneaOutagesClient, cache: dict) -> list[dict]:
             for address in addresses:
                 if not address: continue
                 full_address_query = f"{address}, Poznań"
+                if is_withdrawn(outage) and full_address_query not in cache:
+                    continue  # Never saved, so there is nothing to remove and no need to geocode it.
                 location_data = None
                 
                 if full_address_query in cache:
@@ -199,6 +229,8 @@ def get_all_outages(client: EneaOutagesClient, cache: dict) -> list[dict]:
                     "original_description": outage.description,
                 }
                 outage_item["id"] = generate_outage_id(outage_item)
+                if is_withdrawn(outage):
+                    outage_item["withdrawn"] = True
                 processed_outages.append(outage_item)
     
     return processed_outages
@@ -220,15 +252,7 @@ def main():
     today_file = DATA_DIR / f"outages_{today_str}.json"
     
     today_data = load_json_file(today_file)
-    existing_outages = today_data.get("outages", [])
-    existing_ids = {o['id'] for o in existing_outages}
-
-    merged_outages = existing_outages
-    for new_outage in new_outages:
-        if new_outage['id'] not in existing_ids:
-            merged_outages.append(new_outage)
-            existing_ids.add(new_outage['id'])
-    
+    merged_outages = merge_outages(today_data.get("outages", []), new_outages)
     merged_outages.sort(key=lambda x: (x['start_time'], x['end_time'], x['geocoded_address']))
     
     final_today_data = {

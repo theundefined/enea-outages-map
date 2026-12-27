@@ -16,7 +16,7 @@ The map can be viewed here: [https://enea-awarie.aramin.net/](https://enea-awari
 
 *   A **GitHub Actions** workflow runs every 10 minutes.
 *   It executes a **Python script** (`backend/update_data.py`) which:
-    1.  Fetches current and planned outages using the `enea-outages` library.
+    1.  Fetches current and planned outages using the `enea-outages` library. Notices that Enea marks as cancelled or resolved are left out, and removed from the day's data if they were saved earlier (needs an `enea-outages` release newer than 0.6.1).
     2.  Parses the descriptions to find addresses in Poznań.
     3.  Uses `geopy` to convert addresses to coordinates, leveraging a file-based cache (`backend/geocoding_cache.json`) to minimize API calls.
     4.  Saves the final data into `docs/data/outages.json`.
