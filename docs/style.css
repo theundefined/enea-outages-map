@@ -50,6 +50,22 @@ h1 {
     text-decoration: underline;
 }
 
+.stale-notice {
+    box-sizing: border-box;
+    width: 90%;
+    max-width: 1200px;
+    margin-top: 10px;
+    padding: 10px 14px;
+    border: 1px solid #e0a800;
+    border-radius: 8px;
+    background: #fff3cd;
+    color: #664d03;
+}
+
+.stale-notice[hidden] {
+    display: none;
+}
+
 #map {
     height: 80vh;
     width: 90%;

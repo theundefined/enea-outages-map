@@ -125,6 +125,21 @@ function groupVisibleOutages(outages, now, isCurrentView) {
     return result;
 }
 
+// The updater writes last_update after every successful fetch (about every 10 min), also when the
+// outages did not change, and leaves it alone when the source fails. Its age is thus enough to tell
+// outdated data from data without changes.
+const STALE_AFTER_MS = 60 * 60 * 1000;
+
+// Returns the warning to show for data fetched at lastUpdate, or null if it is recent enough.
+function staleDataNotice(lastUpdate, now) {
+    const updated = new Date(lastUpdate || NaN);
+    if (isNaN(updated) || now - updated < STALE_AFTER_MS) return null;
+
+    const date = updated.toLocaleString('pl-PL', { dateStyle: 'long', timeStyle: 'short' });
+    return `⚠️ Dane mogą być nieaktualne. Ostatnio udało się je pobrać ${date}. ` +
+        'Źródło Enei lub automat pobierający dane może być chwilowo niedostępny – ' +
+        'nowych awarii i wyłączeń może tu brakować.';
+}
 
 document.addEventListener('DOMContentLoaded', () => {
     const map = L.map('map').setView([52.4064, 16.9252], 12);
@@ -160,6 +175,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     const dateSelector = document.getElementById('date-selector');
+    const staleNotice = document.getElementById('stale-notice');
     const infoControl = L.control();
 
     infoControl.onAdd = function (map) {
@@ -223,6 +239,14 @@ document.addEventListener('DOMContentLoaded', () => {
         return allDataCache[date];
     }
 
+    // Only the "Aktualne" view claims to be up to date, so only that view needs the warning.
+    function updateStaleNotice() {
+        const currentData = dateSelector.value === 'current' ? allDataCache[masterIndex[0]] : null;
+        const text = currentData ? staleDataNotice(currentData.last_update, new Date()) : null;
+        if (staleNotice.textContent !== (text || '')) staleNotice.textContent = text || '';
+        staleNotice.hidden = !text;
+    }
+
     // fresh: bypass the in-memory cache; quiet: background refresh that keeps the current
     // map on errors and defers rendering while a popup is open (the data is cached for the next tick).
     async function loadDataForSelection(selectedValue, { fresh = false, quiet = false } = {}) {
@@ -259,6 +283,7 @@ document.addEventListener('DOMContentLoaded', () => {
             dataPayload = await fetchDayData(dateToFetch, fresh);
         } catch (error) {
             console.error(`Error loading data for ${dateToFetch}:`, error);
+            updateStaleNotice(); // An open tab that cannot refresh gets outdated too.
             if (!quiet) {
                 infoControl.update(`Błąd ładowania danych dla ${dateToFetch}`);
                 clearAllLayers();
@@ -268,6 +293,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // The user may have switched views while the request was in flight.
         if (dateSelector.value !== selectedValue) return;
+        updateStaleNotice();
         if (quiet && popupOpen) return;
 
         renderOutages(dataPayload.outages || [], referenceDate, isCurrentView);
@@ -357,5 +383,5 @@ document.addEventListener('DOMContentLoaded', () => {
 
 // For testing purposes
 if (typeof module !== 'undefined' && module.exports) {
-    module.exports = { categorizeOutage, groupVisibleOutages };
+    module.exports = { categorizeOutage, groupVisibleOutages, staleDataNotice };
 }
