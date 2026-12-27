@@ -135,12 +135,16 @@ def parse_addresses_from_description(description: str) -> list[str]:
     return list(set(a for a in addresses if a))
 
 
-def get_all_outages(client: EneaOutagesClient, cache: dict) -> list[dict]:
+def get_all_outages(client: EneaOutagesClient, cache: dict) -> list[dict] | None:
     """
     Fetches all planned and unplanned outages, geocodes them,
     and returns a list of processed outage dictionaries.
+    Returns None if the source gave no reports at all for the whole region: that means it is
+    unavailable (enea-outages 0.6.1 reads Enea's maintenance page as an empty list), while an
+    empty list means that it works and there is nothing in Poznań.
     """
     processed_outages: list[dict] = []
+    report_count = 0
 
     for outage_type in [OutageType.PLANNED, OutageType.UNPLANNED]:
         print(f"\n--- Fetching {outage_type.name} outages for region: {REGION} ---")
@@ -151,6 +155,7 @@ def get_all_outages(client: EneaOutagesClient, cache: dict) -> list[dict]:
             continue
 
         print(f"Found {len(outages)} {outage_type.name} outage reports.")
+        report_count += len(outages)
 
         for outage in outages:
             poznan_segment = extract_poznan_segment(outage.description)
@@ -201,7 +206,7 @@ def get_all_outages(client: EneaOutagesClient, cache: dict) -> list[dict]:
                 outage_item["id"] = generate_outage_id(outage_item)
                 processed_outages.append(outage_item)
     
-    return processed_outages
+    return processed_outages if report_count else None
 
 
 def main():
@@ -212,8 +217,9 @@ def main():
     client = EneaOutagesClient()
 
     new_outages = get_all_outages(client, geocoding_cache)
-    if not new_outages:
-        print("No new outages to process. Exiting.")
+    if new_outages is None:
+        # Keep last_update as it is: the frontend uses its age to warn about outdated data.
+        print("No data from the source. Exiting.")
         return
 
     today_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")

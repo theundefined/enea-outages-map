@@ -1,4 +1,4 @@
-const { categorizeOutage, groupVisibleOutages } = require('./script.js');
+const { categorizeOutage, groupVisibleOutages, staleDataNotice } = require('./script.js');
 
 describe('categorizeOutage', () => {
 
@@ -143,5 +143,102 @@ describe('groupVisibleOutages', () => {
     test('excludes hidden outages', () => {
         const groups = groupVisibleOutages([unplanned(52, 16, 'A', '2025-12-05T11:00:00')], now, true);
         expect(groups).toHaveLength(0);
+    });
+});
+
+describe('staleDataNotice', () => {
+    const now = new Date('2026-12-27T12:00:00Z');
+
+    test('is empty while the data is regularly updated', () => {
+        expect(staleDataNotice('2026-12-27T11:50:00.123456+00:00', now)).toBeNull();
+        expect(staleDataNotice('2026-12-27T11:01:00+00:00', now)).toBeNull();
+    });
+
+    test('names the last successful fetch when the data is outdated', () => {
+        expect(staleDataNotice('2026-12-27T11:00:00+00:00', now)).toContain('27 grudnia 2026');
+        expect(staleDataNotice('2026-12-18T14:16:14.888592+00:00', now)).toContain('18 grudnia 2026');
+    });
+
+    test('is empty when the time is unknown or ahead of the clock', () => {
+        expect(staleDataNotice('', now)).toBeNull();
+        expect(staleDataNotice(undefined, now)).toBeNull();
+        expect(staleDataNotice('2026-12-27T13:00:00+00:00', now)).toBeNull();
+    });
+});
+
+describe('stale data notice on the page', () => {
+    const files = {};
+    const flush = () => jest.advanceTimersByTimeAsync(0);
+    const notice = () => document.getElementById('stale-notice');
+
+    // Just enough of Leaflet for the page to start.
+    function fakeLeaflet() {
+        const layer = () => ({ addTo() { return this; }, clearLayers() {}, bindPopup() { return this; }, on() {} });
+        const control = () => ({ addTo() { if (this.onAdd) this.onAdd(); return this; } });
+        control.layers = control;
+        return {
+            map: () => ({ setView() { return this; }, on() {} }),
+            tileLayer: layer, layerGroup: layer, marker: layer, control,
+            Icon: class {},
+            DomUtil: { create: tag => document.createElement(tag) },
+        };
+    }
+
+    async function select(value) {
+        const selector = document.getElementById('date-selector');
+        selector.value = value;
+        selector.dispatchEvent(new Event('change'));
+        await flush();
+    }
+
+    beforeAll(async () => {
+        jest.useFakeTimers({ now: new Date('2026-12-27T12:00:00Z') });
+        const html = require('fs').readFileSync(require('path').join(__dirname, 'index.html'), 'utf8');
+        document.body.innerHTML = html.match(/<body>([\s\S]*)<\/body>/)[1];
+        global.L = fakeLeaflet();
+        global.fetch = jest.fn(async url => (
+            files[url] ? { ok: true, json: async () => JSON.parse(JSON.stringify(files[url])) } : { ok: false, status: 404 }
+        ));
+        files['data/master_index.json'] = ['2026-12-27', '2026-12-18'];
+        files['data/outages_2026-12-27.json'] = { last_update: '2026-12-27T11:55:00+00:00', outages: [] };
+        files['data/outages_2026-12-18.json'] = { last_update: '2026-12-18T14:16:14+00:00', outages: [] };
+        document.dispatchEvent(new Event('DOMContentLoaded'));
+        await flush();
+    });
+
+    afterAll(() => {
+        jest.useRealTimers();
+        delete global.L;
+        delete global.fetch;
+    });
+
+    test('follows the age of the data in the current view only', async () => {
+        expect(notice().hidden).toBe(true);
+
+        // The updater keeps failing, so the file stays the same.
+        await jest.advanceTimersByTimeAsync(54 * 60 * 1000);
+        expect(notice().hidden).toBe(true);
+        await jest.advanceTimersByTimeAsync(2 * 60 * 1000);
+        expect(notice().hidden).toBe(false);
+        expect(notice().textContent).toContain('27 grudnia 2026');
+
+        // Old days are final, not outdated.
+        await select('2026-12-18');
+        expect(notice().hidden).toBe(true);
+        await select('current');
+        expect(notice().hidden).toBe(false);
+
+        // A successful fetch without any change in the outages moves last_update only.
+        files['data/outages_2026-12-27.json'].last_update = new Date().toISOString();
+        await jest.advanceTimersByTimeAsync(60 * 1000);
+        expect(notice().hidden).toBe(true);
+    });
+
+    test('appears also when the open page cannot refresh the data', async () => {
+        jest.spyOn(console, 'error').mockImplementation(() => {});
+        delete files['data/outages_2026-12-27.json'];
+        await jest.advanceTimersByTimeAsync(61 * 60 * 1000);
+        expect(notice().hidden).toBe(false);
+        console.error.mockRestore();
     });
 });

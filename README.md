@@ -21,7 +21,7 @@ The map can be viewed here: [https://enea-awarie.aramin.net/](https://enea-awari
     3.  Uses `geopy` to convert addresses to coordinates, leveraging a file-based cache (`backend/geocoding_cache.json`) to minimize API calls.
     4.  Saves the final data into `docs/data/outages.json`.
 *   The workflow commits the updated `outages.json` and `geocoding_cache.json` files to the repository.
-*   The **frontend** is a static HTML page with JavaScript and [Leaflet.js](https://leafletjs.com/) that reads the JSON data and displays it on an [OpenStreetMap](https://www.openstreetmap.org/) tile layer.
+*   The **frontend** is a static HTML page with JavaScript and [Leaflet.js](https://leafletjs.com/) that reads the JSON data and displays it on an [OpenStreetMap](https://www.openstreetmap.org/) tile layer. When the data has not been fetched successfully for over an hour, the page says so.
 
 ## Local Development
 
